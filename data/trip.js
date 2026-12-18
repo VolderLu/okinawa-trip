@@ -9,9 +9,9 @@ window.TRIP = {
   title: "沖繩 7 天自駕慢旅",
   subtitle: "看海・放鬆・美食・購物・自然",
   // 有內容時會在首頁顯示提醒橫幅；不需要時改成 "" 即可
-  notice: "行程撞到日本黃金週（4/29 起），租車與住宿請盡早預訂。機票、住宿確定後再填入。",
-  start: "2027-04-26", // YYYY-MM-DD
-  end: "2027-05-02",
+  notice: "日期 4/17–4/23，避開日本黃金週（4/29 起）。機票、住宿確定後再填入。",
+  start: "2027-04-17", // YYYY-MM-DD
+  end: "2027-04-23",
   people: 2,
   currency: "TWD",
 
@@ -112,7 +112,7 @@ window.TRIP = {
       stay: "北谷",
       items: [
         { time: "09:00", name: "真榮田岬・青之洞窟浮潛（選配）", place: "bluecave", type: "spot", note: "需預約，視海況；不浮潛可看海" },
-        { time: "11:00", name: "琉球村：古民家、太鼓舞表演、午餐", place: "ryukyumura", type: "spot", note: "9:30–17:00（16:00 前要入園），離青之洞窟大約 5 分鐘；4/29 昭和之日，黃金週開始，人多" },
+        { time: "11:00", name: "琉球村：古民家、太鼓舞表演、午餐", place: "ryukyumura", type: "spot", note: "9:30–17:00（16:00 前要入園），離青之洞窟大約 5 分鐘" },
         { time: "15:00", name: "殘波岬 燈塔與斷崖", place: "zanpa", type: "spot", note: "開車到 BANTA 大約 10 分鐘" },
         { time: "17:30", name: "⭐ BANTA CAFE 看夕陽", place: "banta", type: "food", note: "日落約 19:10；最後點餐為日落時間" },
         { time: "19:30", name: "OLU Grill 鐵板燒晚餐（選配）", place: "banta", type: "food", note: "在 BANTA CAFE 旁，可網路預約" }
@@ -124,7 +124,7 @@ window.TRIP = {
       stay: "瀨底島（2 晚）",
       items: [
         { time: "08:30", name: "北谷退房，走高速道路北上", type: "move", note: "約 1 小時 30 分" },
-        { time: "10:00", name: "沖繩美麗海水族館", place: "churaumi", type: "spot", note: "黃金週人多，先買好票" },
+        { time: "10:00", name: "沖繩美麗海水族館", place: "churaumi", type: "spot", note: "先買好票，早點到人比較少" },
         { time: "13:00", name: "備瀨福木林道 散步・午餐", place: "bise", type: "spot", note: "可租腳踏車" },
         { time: "15:30", name: "瀨底大橋・Anchi 海灘拍照", place: "sesokobr", type: "spot", note: "車停橋頭停車場；海流快，不游泳" },
         { time: "17:00", name: "入住瀨底島，瀨底海灘看夕陽", place: "sesoko", type: "spot", note: "4 月下旬開放，有防水母網" }
@@ -136,8 +136,8 @@ window.TRIP = {
       stay: "瀨底島",
       items: [
         { time: "10:00", name: "開車過古宇利大橋", place: "kouri", type: "spot", note: "細節待排（見 spots/north.md）" },
-        { time: "11:00", name: "Tinu 海灘・心形岩", place: "tinu", type: "spot", note: "退潮時比較好拍" },
-        { time: "12:30", name: "⭐ お食事処 文ちゃん 午餐", place: "fumichan", type: "food", note: "在高處，看得到大橋；11:00–18:00，週三公休；上菜慢，要留 75 分鐘；有網站標示已關店，出發前一定要打電話確認；5 月不建議點海膽丼；備案是しらさ食堂或 KOURI SHRIMP（見 spots/north.md）" },
+        { time: "11:00", name: "Tinu 海灘・心形岩", place: "tinu", type: "spot", note: "4/22 大潮，乾潮 13:42，中午前後岩場露出很多，可以走下去；穿防滑鞋" },
+        { time: "12:30", name: "⭐ お食事処 文ちゃん 午餐", place: "fumichan", type: "food", note: "在高處，看得到大橋；11:00–18:00，週三公休；上菜慢，要留 75 分鐘；有網站標示已關店，出發前一定要打電話確認；4 月吃不到在地海膽，不建議點海膽丼；備案是しらさ食堂或 KOURI SHRIMP（見 spots/north.md）" },
         { time: "14:00", name: "海灘放空、島上咖啡廳", type: "spot" },
         { time: "17:30", name: "回瀨底島，度假村晚餐", type: "stay" }
       ]
@@ -151,24 +151,24 @@ window.TRIP = {
         { time: "11:00", name: "⭐ 首里茶房 美里うどぅん 午餐", place: "misato", type: "food", note: "11:00 開門，建議一開門就到；人氣第一是美里御殿沖繩麵，也有海葡萄丼；午餐大約 ¥1,000；營業到 16:00 或 18:00（資料不一致，要確認）" },
         { time: "12:15", name: "首里城公園散步（選配）", place: "shuri", type: "spot", note: "開車大約 5 分鐘" },
         { time: "13:15", name: "Ashibinaa Outlet 購物", place: "ashibinaa", type: "shop", note: "離機場近，適合最後一天" },
-        { time: "14:45", name: "加油、還車、前往機場", place: "oka", type: "move", note: "時間依回程航班調整；黃金週預留多一點時間；航班比較晚的話，可以加去瀨長島 Umikaji Terrace；機場連結航廈也有塩屋" }
+        { time: "14:45", name: "加油、還車、前往機場", place: "oka", type: "move", note: "時間依回程航班調整；航班比較晚的話，可以加去瀨長島 Umikaji Terrace；機場連結航廈也有塩屋" }
       ]
     }
   ],
 
   // ---------- 交通 ----------
   flights: [
-    { leg: "去程 4/26", airline: "待定", flight: "", from: "TPE", to: "OKA", depart: "", arrive: "", price: null },
-    { leg: "回程 5/2", airline: "待定", flight: "", from: "OKA", to: "TPE", depart: "", arrive: "", price: null }
+    { leg: "去程 4/17", airline: "待定", flight: "", from: "TPE", to: "OKA", depart: "", arrive: "", price: null },
+    { leg: "回程 4/23", airline: "待定", flight: "", from: "OKA", to: "TPE", depart: "", arrive: "", price: null }
   ],
   car: {
     company: "待定",
-    pickup: "那霸機場 4/26",
-    dropoff: "那霸機場 5/2",
+    pickup: "那霸機場 4/17",
+    dropoff: "那霸機場 4/23",
     model: "小型車即可（2 人＋行李）",
     price: null,
     notes: [
-      "黃金週車子會被租光，建議現在就訂",
+      "4 月中旬不是日本連假，但熱門車型還是建議早訂",
       "需要台灣駕照＋日文譯本（監理站申請）",
       "建議加保免責補償（NOC），並加租 ETC 卡"
     ]
@@ -181,9 +181,9 @@ window.TRIP = {
 
   // ---------- 住宿 ----------
   stays: [
-    { nights: "4/26（1 晚）", name: "待定", area: "那霸市區", price: null, checkin: "", checkout: "", place: null },
-    { nights: "4/27–4/29（3 晚）", name: "待定", area: "北谷（美國村附近）", price: null, checkin: "", checkout: "", place: null },
-    { nights: "4/30–5/1（2 晚）", name: "候選：瀨底希爾頓度假村", area: "瀨底島", price: null, checkin: "", checkout: "", place: "sesoko" }
+    { nights: "4/17（1 晚）", name: "待定", area: "那霸市區", price: null, checkin: "", checkout: "", place: null },
+    { nights: "4/18–4/20（3 晚）", name: "待定", area: "北谷（美國村附近）", price: null, checkin: "", checkout: "", place: null },
+    { nights: "4/21–4/22（2 晚）", name: "候選：瀨底希爾頓度假村", area: "瀨底島", price: null, checkin: "", checkout: "", place: "sesoko" }
   ],
 
   // ---------- 預算（2 人粗估，單位為 currency；確定後改成實際數字） ----------
@@ -198,16 +198,16 @@ window.TRIP = {
 
   // ---------- 行前清單（勾選狀態存在瀏覽器中） ----------
   checklist: [
-    { group: "盡早預訂（黃金週）", items: ["租車", "住宿：那霸・北谷・瀨底", "機票", "美麗海水族館門票", "OLU Grill 晚餐（選配）", "青之洞窟浮潛（選配）", "Petaluna 北谷調香體驗（確認需不需要預約）"] },
-    { group: "出發前確認", items: ["Fontana Gelato 山苦瓜口味是否供應", "mille mele 那霸機場店的位置和營業時間", "DEAR OKINAWA 4/26 有沒有開（看 IG）", "花商、鹽屋、Petaluna 的營業時間", "Fluffy Coconut 地址、營業時間、會不會提早賣完", "WaGyu Café KAPUKA 4/27 晚餐訂位", "お食事処 文ちゃん 還有沒有營業（打電話確認）", "首里茶房 美里うどぅん 5/2（日）營業時間", "琉球村營業時間與門票"] },
+    { group: "盡早預訂", items: ["租車", "住宿：那霸・北谷・瀨底", "機票", "美麗海水族館門票", "OLU Grill 晚餐（選配）", "青之洞窟浮潛（選配）", "Petaluna 北谷調香體驗（確認需不需要預約）"] },
+    { group: "出發前確認", items: ["Fontana Gelato 山苦瓜口味是否供應", "mille mele 那霸機場店的位置和營業時間", "DEAR OKINAWA 4/17（六） 有沒有開（看 IG）", "花商、鹽屋、Petaluna 的營業時間", "Fluffy Coconut 地址、營業時間、會不會提早賣完", "WaGyu Café KAPUKA 4/18（日）晚餐訂位", "お食事処 文ちゃん 還有沒有營業（打電話確認）", "首里茶房 美里うどぅん 4/23（五）營業時間", "琉球村營業時間與門票"] },
     { group: "證件", items: ["護照（效期 6 個月以上）", "台灣駕照＋日文譯本", "Visit Japan Web 登錄", "旅遊保險"] },
     { group: "隨身物品", items: ["日圓・信用卡", "網卡 / eSIM", "充電器・行動電源・車用充電線", "防曬乳・墨鏡・帽子", "泳衣・拖鞋・浮潛用具", "薄外套"] }
   ],
 
   tips: [
-    "4 月底沖繩約 22–27°C，已經可以下水，紫外線很強",
-    "4/29 起是日本黃金週：景點早點到，市區容易塞車",
-    "5 月中左右進入梅雨季，這趟剛好在梅雨前",
+    "4 月中旬沖繩白天約 22–25°C，可以下水但偏涼，紫外線很強",
+    "4/17–4/23 不是日本連假（黃金週 4/29 才開始），人潮比較少，熱門景點還是早點到",
+    "沖繩梅雨季大約 5 月上中旬開始，這趟在梅雨前",
     "日本靠左行駛，市區速限多為 40–50 km/h",
     "小店、市場很多只收現金"
   ]
