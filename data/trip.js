@@ -2,6 +2,7 @@
 // 沖繩行程資料：網站所有內容都從這個檔案讀取。
 // ⚠️ 此 repo 是公開的：不要寫入訂位代號、訂房編號、護照號碼、電話等個資。
 //    敏感資料請放在 private/ 資料夾（不會被上傳）。
+// 景點詳細筆記在 spots/*.md
 // ============================================================
 
 window.TRIP = {
@@ -16,28 +17,32 @@ window.TRIP = {
 
   // ---------- 地點（行程與地圖共用） ----------
   // type: spot 景點 / food 美食 / shop 購物 / stay 住宿 / move 交通
+  // lat/lng 為地圖標示用的約略位置；q 是 Google 地圖導航時搜尋的日文名稱
   places: {
-    oka:       { name: "那霸機場",               lat: 26.2060, lng: 127.6469, type: "move" },
-    senaga:    { name: "瀨長島 Umikaji Terrace", lat: 26.1755, lng: 127.6413, type: "spot" },
-    kokusai:   { name: "國際通",                 lat: 26.2149, lng: 127.6853, type: "shop" },
-    makishi:   { name: "第一牧志公設市場",       lat: 26.2140, lng: 127.6900, type: "food" },
-    shuri:     { name: "首里城公園",             lat: 26.2170, lng: 127.7195, type: "spot" },
-    sefa:      { name: "齋場御嶽",               lat: 26.1730, lng: 127.8260, type: "spot" },
-    chinen:    { name: "知念岬公園",             lat: 26.1720, lng: 127.8310, type: "spot" },
-    hamabe:    { name: "濱邊的茶屋",             lat: 26.1510, lng: 127.7970, type: "food" },
-    mibaru:    { name: "新原海灘",               lat: 26.1430, lng: 127.7920, type: "spot" },
-    american:  { name: "北谷美國村・日落海灘",   lat: 26.3160, lng: 127.7571, type: "shop" },
-    aeon:      { name: "AEON MALL Rycom",        lat: 26.3130, lng: 127.7960, type: "shop" },
-    kaichu:    { name: "海中道路",               lat: 26.3300, lng: 127.9100, type: "spot" },
-    nuchimasu: { name: "宮城島 果報崖・製鹽所",  lat: 26.3720, lng: 127.9790, type: "spot" },
-    ikei:      { name: "伊計海灘",               lat: 26.3890, lng: 127.9930, type: "spot" },
-    zanpa:     { name: "殘波岬",                 lat: 26.4400, lng: 127.7140, type: "spot" },
-    bluecave:  { name: "真榮田岬（青之洞窟）",   lat: 26.4430, lng: 127.7720, type: "spot" },
-    manzamo:   { name: "萬座毛",                 lat: 26.5050, lng: 127.8505, type: "spot" },
-    churaumi:  { name: "沖繩美麗海水族館",       lat: 26.6943, lng: 127.8779, type: "spot" },
-    bise:      { name: "備瀨福木林道",           lat: 26.7080, lng: 127.8800, type: "spot" },
-    kouri:     { name: "古宇利大橋・古宇利島",   lat: 26.6950, lng: 128.0180, type: "spot" },
-    ashibinaa: { name: "Ashibinaa Outlet",       lat: 26.1690, lng: 127.6620, type: "shop" }
+    oka:       { name: "那霸機場",                 q: "那覇空港",                     lat: 26.2060, lng: 127.6469, type: "move" },
+    senaga:    { name: "瀨長島 Umikaji Terrace",   q: "瀬長島ウミカジテラス",         lat: 26.1755, lng: 127.6413, type: "spot" },
+    kokusai:   { name: "國際通",                   q: "国際通り 那覇",                lat: 26.2149, lng: 127.6853, type: "shop" },
+    makishi:   { name: "第一牧志公設市場",         q: "第一牧志公設市場",             lat: 26.2140, lng: 127.6900, type: "food" },
+    sefa:      { name: "齋場御嶽",                 q: "斎場御嶽",                     lat: 26.1730, lng: 127.8260, type: "spot" },
+    chinen:    { name: "知念岬公園",               q: "知念岬公園",                   lat: 26.1720, lng: 127.8310, type: "spot" },
+    hamabe:    { name: "濱邊的茶屋",               q: "浜辺の茶屋 南城市",            lat: 26.1510, lng: 127.7970, type: "food" },
+    mibaru:    { name: "新原海灘",                 q: "新原ビーチ",                   lat: 26.1430, lng: 127.7920, type: "spot" },
+    american:  { name: "北谷美國村・日落海灘",     q: "美浜アメリカンビレッジ",       lat: 26.3160, lng: 127.7571, type: "shop" },
+    aeon:      { name: "AEON MALL Rycom",          q: "イオンモール沖縄ライカム",     lat: 26.3130, lng: 127.7960, type: "shop" },
+    ayahashi:  { name: "海之站 AYAHASHI 館",       q: "海の駅あやはし館",             lat: 26.3270, lng: 127.9050, type: "food" },
+    yamashita: { name: "Boulangerie Cafe Yamashita", q: "Boulangerie Cafe Yamashita 平安座", lat: 26.3450, lng: 127.9350, type: "food" },
+    ikei:      { name: "伊計海灘",                 q: "伊計ビーチ",                   lat: 26.3890, lng: 127.9930, type: "spot" },
+    hamahiga:  { name: "濱比嘉島 シルミチュー",    q: "シルミチュー",                 lat: 26.3260, lng: 127.9600, type: "spot" },
+    bluecave:  { name: "真榮田岬（青之洞窟）",     q: "真栄田岬",                     lat: 26.4430, lng: 127.7720, type: "spot" },
+    zanpa:     { name: "殘波岬",                   q: "残波岬",                       lat: 26.4400, lng: 127.7140, type: "spot" },
+    banta:     { name: "BANTA CAFE",               q: "BANTA CAFE by 星野リゾート",   lat: 26.3990, lng: 127.7240, type: "food" },
+    churaumi:  { name: "沖繩美麗海水族館",         q: "沖縄美ら海水族館",             lat: 26.6943, lng: 127.8779, type: "spot" },
+    bise:      { name: "備瀨福木林道",             q: "備瀬のフクギ並木",             lat: 26.7080, lng: 127.8800, type: "spot" },
+    sesokobr:  { name: "瀨底大橋・Anchi 海灘",     q: "アンチ浜",                     lat: 26.6440, lng: 127.8720, type: "spot" },
+    sesoko:    { name: "瀨底海灘",                 q: "瀬底ビーチ",                   lat: 26.6490, lng: 127.8550, type: "spot" },
+    kouri:     { name: "古宇利大橋",               q: "古宇利大橋",                   lat: 26.6950, lng: 128.0180, type: "spot" },
+    tinu:      { name: "Tinu 海灘（心形岩）",      q: "ティーヌ浜",                   lat: 26.7170, lng: 128.0200, type: "spot" },
+    ashibinaa: { name: "Ashibinaa Outlet",         q: "沖縄アウトレットモール あしびなー", lat: 26.1690, lng: 127.6620, type: "shop" }
   },
 
   // ---------- 每日行程 ----------
@@ -49,13 +54,14 @@ window.TRIP = {
       items: [
         { time: "14:00", name: "抵達那霸機場、取車", place: "oka", type: "move", note: "時間依航班調整；租車公司接駁車在機場外" },
         { time: "16:30", name: "瀨長島 Umikaji Terrace 散步、看飛機和夕陽", place: "senaga", type: "spot", note: "白色階梯小店，適合喝飲料放空" },
-        { time: "19:00", name: "國際通晚餐、逛街", place: "kokusai", type: "food", note: "第一晚不排太滿" }
+        { time: "19:00", name: "牧志公設市場 海鮮晚餐", place: "makishi", type: "food", note: "1 樓買海鮮，2 樓代客料理" },
+        { time: "20:30", name: "國際通 散步逛街", place: "kokusai", type: "shop" }
       ]
     },
     {
       title: "南部海景・海邊咖啡",
       area: "南部 → 北谷",
-      stay: "北谷（2 晚）",
+      stay: "北谷（3 晚）",
       items: [
         { time: "09:30", name: "齋場御嶽", place: "sefa", type: "spot", note: "世界遺產，森林與巨岩，步道約 1 小時" },
         { time: "11:00", name: "知念岬公園看海", place: "chinen", type: "spot" },
@@ -66,47 +72,50 @@ window.TRIP = {
     },
     {
       title: "海中道路・離島兜風",
-      area: "中部",
+      area: "中部東海岸",
       stay: "北谷",
       items: [
-        { time: "09:30", name: "開車走海中道路", place: "kaichu", type: "move", note: "兩側都是海，路上就是風景" },
-        { time: "10:30", name: "宮城島 果報崖・製鹽所", place: "nuchimasu", type: "spot", note: "海景斷崖，雪鹽冰淇淋" },
-        { time: "12:30", name: "伊計海灘 玩水、放鬆", place: "ikei", type: "spot", note: "海水很清，需入場費" },
-        { time: "17:00", name: "AEON MALL Rycom 逛街、晚餐", place: "aeon", type: "shop" }
+        { time: "09:30", name: "海之站 AYAHASHI 館", place: "ayahashi", type: "food", note: "海中道路中途休息站，10:00 開門" },
+        { time: "10:30", name: "平安座島 Boulangerie Cafe Yamashita", place: "yamashita", type: "food", note: "招牌海鹽紅豆麵包（ぬちあんぱん）" },
+        { time: "11:30", name: "伊計海灘 玩水、放鬆", place: "ikei", type: "spot", note: "珊瑚礁海灣，需入場費" },
+        { time: "15:00", name: "濱比嘉島 シルミチュー、漁村散步", place: "hamahiga", type: "spot", note: "可去おしゃべりおばあカフェ喝杯飲料" },
+        { time: "18:00", name: "AEON MALL Rycom 逛街、晚餐", place: "aeon", type: "shop" }
       ]
     },
     {
-      title: "西海岸斷崖・度假村放空",
-      area: "恩納村",
-      stay: "恩納村海景度假村（2 晚）",
+      title: "西海岸・BANTA CAFE 夕陽",
+      area: "讀谷・恩納",
+      stay: "北谷",
       items: [
-        { time: "09:30", name: "殘波岬 燈塔與斷崖", place: "zanpa", type: "spot" },
-        { time: "11:00", name: "真榮田岬・青之洞窟浮潛（選配）", place: "bluecave", type: "spot", note: "需預約，視海況" },
-        { time: "15:00", name: "萬座毛", place: "manzamo", type: "spot", note: "象鼻岩" },
-        { time: "16:00", name: "入住度假村，泳池・海灘放空", type: "stay", note: "4/29 昭和之日，黃金週開始，車多" }
+        { time: "09:00", name: "真榮田岬・青之洞窟浮潛（選配）", place: "bluecave", type: "spot", note: "需預約，視海況；不浮潛可看海" },
+        { time: "13:00", name: "殘波岬 燈塔與斷崖", place: "zanpa", type: "spot" },
+        { time: "14:30", name: "回北谷休息、泳池放空", type: "stay", note: "4/29 昭和之日，黃金週開始，車多" },
+        { time: "17:30", name: "⭐ BANTA CAFE 看夕陽", place: "banta", type: "food", note: "日落約 19:10；最後點餐為日落時間" },
+        { time: "19:30", name: "OLU Grill 鐵板燒晚餐（選配）", place: "banta", type: "food", note: "在 BANTA CAFE 旁，可網路預約" }
       ]
     },
     {
-      title: "北部・美麗海與古宇利島",
-      area: "北部",
-      stay: "恩納村",
+      title: "美麗海・瀨底島夕陽",
+      area: "本部半島",
+      stay: "瀨底島（2 晚）",
       items: [
-        { time: "08:30", name: "沖繩美麗海水族館", place: "churaumi", type: "spot", note: "黃金週人多，早點到；先買好票" },
-        { time: "12:00", name: "本部町午餐：沖繩麵", type: "food" },
-        { time: "13:30", name: "備瀨福木林道 散步", place: "bise", type: "spot", note: "可租腳踏車" },
-        { time: "15:30", name: "古宇利大橋・古宇利島", place: "kouri", type: "spot", note: "蝦蝦飯、心形岩" },
-        { time: "18:30", name: "回度假村晚餐", type: "stay" }
+        { time: "08:30", name: "北谷退房，走高速道路北上", type: "move", note: "約 1 小時 30 分" },
+        { time: "10:00", name: "沖繩美麗海水族館", place: "churaumi", type: "spot", note: "黃金週人多，先買好票" },
+        { time: "13:00", name: "備瀨福木林道 散步・午餐", place: "bise", type: "spot", note: "可租腳踏車" },
+        { time: "15:30", name: "瀨底大橋・Anchi 海灘拍照", place: "sesokobr", type: "spot", note: "車停橋頭停車場；海流快，不游泳" },
+        { time: "17:00", name: "入住瀨底島，瀨底海灘看夕陽", place: "sesoko", type: "spot", note: "4 月下旬開放，有防水母網" }
       ]
     },
     {
-      title: "首里城・市場美食・購物",
-      area: "那霸",
-      stay: "那霸市區（1 晚）",
+      title: "古宇利島一整天",
+      area: "古宇利島",
+      stay: "瀨底島",
       items: [
-        { time: "10:00", name: "度假村早上慢慢來，退房後南下", type: "move", note: "恩納村 → 那霸約 1 小時" },
-        { time: "12:00", name: "首里城公園", place: "shuri", type: "spot", note: "正殿持續修復中" },
-        { time: "14:00", name: "第一牧志公設市場 海鮮", place: "makishi", type: "food", note: "1 樓買海鮮，2 樓代客料理" },
-        { time: "15:30", name: "國際通 逛街、買伴手禮", place: "kokusai", type: "shop" }
+        { time: "10:00", name: "開車過古宇利大橋", place: "kouri", type: "spot", note: "細節待排（見 spots/north.md）" },
+        { time: "11:00", name: "Tinu 海灘・心形岩", place: "tinu", type: "spot", note: "退潮時比較好拍" },
+        { time: "12:30", name: "島上午餐：蝦蝦飯", type: "food" },
+        { time: "14:00", name: "海灘放空、島上咖啡廳", type: "spot" },
+        { time: "17:30", name: "回瀨底島，度假村晚餐", type: "stay" }
       ]
     },
     {
@@ -114,8 +123,9 @@ window.TRIP = {
       area: "那霸",
       stay: "",
       items: [
-        { time: "10:00", name: "Ashibinaa Outlet 購物", place: "ashibinaa", type: "shop", note: "離機場近，適合最後一天" },
-        { time: "13:00", name: "加油、還車、前往機場", place: "oka", type: "move", note: "還車前加滿油；黃金週預留多一點時間" }
+        { time: "09:00", name: "瀨底島退房，走高速道路南下", type: "move", note: "約 1 小時 40 分" },
+        { time: "11:00", name: "Ashibinaa Outlet 購物", place: "ashibinaa", type: "shop", note: "離機場近，適合最後一天" },
+        { time: "14:00", name: "加油、還車、前往機場", place: "oka", type: "move", note: "時間依回程航班調整；黃金週預留多一點時間" }
       ]
     }
   ],
@@ -138,23 +148,22 @@ window.TRIP = {
     ]
   },
   transportNotes: [
-    "車程參考：那霸 → 北谷 40 分、北谷 → 恩納村 40 分、恩納村 → 美麗海 1 小時",
+    "車程參考：那霸 → 北谷 40 分、北谷 → 海中道路 50 分、北谷 → BANTA CAFE 30 分、北谷 → 美麗海 1 小時 30 分、瀨底島 → 那霸機場 1 小時 40 分",
     "那霸市區停車費較貴，飯店停車請先確認",
-    "沖繩高速道路可省時間，北上時建議使用"
+    "沖繩高速道路可省時間，南北移動建議使用"
   ],
 
   // ---------- 住宿 ----------
   stays: [
     { nights: "4/26（1 晚）", name: "待定", area: "那霸市區", price: null, checkin: "", checkout: "", place: null },
-    { nights: "4/27–4/28（2 晚）", name: "待定", area: "北谷（美國村附近）", price: null, checkin: "", checkout: "", place: null },
-    { nights: "4/29–4/30（2 晚）", name: "待定", area: "恩納村海景度假村", price: null, checkin: "", checkout: "", place: null },
-    { nights: "5/1（1 晚）", name: "待定", area: "那霸市區", price: null, checkin: "", checkout: "", place: null }
+    { nights: "4/27–4/29（3 晚）", name: "待定", area: "北谷（美國村附近）", price: null, checkin: "", checkout: "", place: null },
+    { nights: "4/30–5/1（2 晚）", name: "候選：瀨底希爾頓度假村", area: "瀨底島", price: null, checkin: "", checkout: "", place: "sesoko" }
   ],
 
   // ---------- 預算（2 人粗估，單位為 currency；確定後改成實際數字） ----------
   budget: [
     { item: "機票", planned: 24000, actual: null },
-    { item: "住宿", planned: 36000, actual: null },
+    { item: "住宿", planned: 40000, actual: null },
     { item: "租車・油・ETC", planned: 13000, actual: null },
     { item: "餐飲", planned: 18000, actual: null },
     { item: "門票・活動", planned: 6000, actual: null },
@@ -163,7 +172,7 @@ window.TRIP = {
 
   // ---------- 行前清單（勾選狀態存在瀏覽器中） ----------
   checklist: [
-    { group: "盡早預訂（黃金週）", items: ["租車", "住宿 4 間", "機票", "美麗海水族館門票", "青之洞窟浮潛（選配）"] },
+    { group: "盡早預訂（黃金週）", items: ["租車", "住宿：那霸・北谷・瀨底", "機票", "美麗海水族館門票", "OLU Grill 晚餐（選配）", "青之洞窟浮潛（選配）"] },
     { group: "證件", items: ["護照（效期 6 個月以上）", "台灣駕照＋日文譯本", "Visit Japan Web 登錄", "旅遊保險"] },
     { group: "隨身物品", items: ["日圓・信用卡", "網卡 / eSIM", "充電器・行動電源・車用充電線", "防曬乳・墨鏡・帽子", "泳衣・拖鞋・浮潛用具", "薄外套"] }
   ],

@@ -39,7 +39,9 @@
     return (T.currency === "JPY" ? "¥" : "$") + Number(n).toLocaleString("zh-TW");
   }
   function gmap(p) {
-    return "https://www.google.com/maps/search/?api=1&query=" + p.lat + "," + p.lng;
+    // 用名稱搜尋（q 為日文名）比座標準確；沒有名稱才用座標
+    var q = p.q || p.name || (p.lat + "," + p.lng);
+    return "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(q);
   }
   function placeOf(id) { return id && T.places[id]; }
   function sum(arr, key) {
