@@ -12,6 +12,22 @@
 - 黃金週期間人一定很多，最好開門前或平日去
 - 菜單 PDF：https://banta-cafe.com/wp-content/uploads/2025/12/a10b0d5e82087619558fbb52e7907e37.pdf
 
+## Petaluna 北谷 Sunset 店（精油）
+- 在北谷 Sunset 區，美國村附近；從美國村過去，或從 BANTA CAFE 回程時順路
+- 可以體驗用天然精油調香水，30–45 分鐘，¥3,850，很適合兩個人一起做（要先確認需不需要預約）
+- 參考：https://www.wwdjapan.com/articles/2335851
+
+## WaGyu Café KAPUKA（北谷，和牛）
+- 地址：北谷町美浜 51-1 Makai Resort 北谷 1 樓，在美國村旁邊，看得到海
+- 營業時間：9:00–22:00，全年無休（以 tabiiro 的資料為準，出發前要再確認）
+- 早午餐和各種和牛料理，例如牛排丼大約 ¥1,500（未稅）；人多，建議打電話訂位；可刷卡，不能用電子錢包
+- 參考：https://tabiiro.jp/gourmet/s/311972-nakagami-wagyucafekapuka/ 、https://s.tabelog.com/en/okinawa/A4703/A470304/47018967/
+
+## Fluffy Coconut（胡屋，馬拉薩達）
+- 位置：沖繩市胡屋。**還沒查到確切地址和營業時間**，要用 Google Maps 或 IG 確認
+- 口味有砂糖、香草鮮奶油、起司奶油；可用 PayPay；有評論說開門時排了大約 20 人，等了快 1 小時
+- 參考：https://retty.me/restaurant/100001736660/
+
 ## 海中道路：平安座島、濱比嘉島、伊計島
 從那霸開車約 1 小時 20 分到 1 小時 30 分。建議順序：海之站 → 伊計島 → 回程經過濱比嘉島。
 

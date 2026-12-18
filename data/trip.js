@@ -42,19 +42,31 @@ window.TRIP = {
     sesoko:    { name: "瀨底海灘",                 q: "瀬底ビーチ",                   lat: 26.6490, lng: 127.8550, type: "spot" },
     kouri:     { name: "古宇利大橋",               q: "古宇利大橋",                   lat: 26.6950, lng: 128.0180, type: "spot" },
     tinu:      { name: "Tinu 海灘（心形岩）",      q: "ティーヌ浜",                   lat: 26.7170, lng: 128.0200, type: "spot" },
-    ashibinaa: { name: "Ashibinaa Outlet",         q: "沖縄アウトレットモール あしびなー", lat: 26.1690, lng: 127.6620, type: "shop" }
+    ashibinaa: { name: "Ashibinaa Outlet",         q: "沖縄アウトレットモール あしびなー", lat: 26.1690, lng: 127.6620, type: "shop" },
+    fontana:   { name: "Fontana Gelato",           q: "Fontana Gelato 国際通り",       lat: 26.2148, lng: 127.6872, type: "food" },
+    hanasho:   { name: "花商 花生豆腐專門店",      q: "花商 ジーマーミ豆腐 新天地市場通り", lat: 26.2128, lng: 127.6893, type: "food" },
+    shioya:    { name: "鹽屋 國際通店",            q: "塩屋 国際通り店",               lat: 26.2170, lng: 127.6905, type: "food" },
+    petalunaN: { name: "Petaluna 新都心本店",      q: "ペタルーナ 新都心本店",         lat: 26.2235, lng: 127.6975, type: "shop" },
+    petalunaC: { name: "Petaluna 北谷 Sunset 店",  q: "ペタルーナ 北谷サンセット店",   lat: 26.3150, lng: 127.7555, type: "shop" },
+    kapuka:    { name: "WaGyu Café KAPUKA",        q: "WaGyu-Cafe KAPUKA 北谷",        lat: 26.3205, lng: 127.7535, type: "food" },
+    fluffy:    { name: "Fluffy Coconut（馬拉薩達）", q: "Fluffy Coconut マラサダ 沖縄市", lat: 26.3340, lng: 127.8030, type: "food" },
+    ryukyumura:{ name: "琉球村",                   q: "琉球村 恩納村",                 lat: 26.4277, lng: 127.7736, type: "spot" }
   },
 
   // ---------- 每日行程 ----------
   days: [
     {
-      title: "抵達・瀨長島看夕陽",
+      title: "抵達・國際通甜點散步",
       area: "那霸",
       stay: "那霸市區（1 晚）",
       items: [
         { time: "14:00", name: "抵達那霸機場、取車", place: "oka", type: "move", note: "時間依航班調整；租車公司接駁車在機場外" },
-        { time: "16:30", name: "瀨長島 Umikaji Terrace 散步、看飛機和夕陽", place: "senaga", type: "spot", note: "白色階梯小店，適合喝飲料放空" },
-        { time: "19:00", name: "牧志公設市場 海鮮晚餐", place: "makishi", type: "food", note: "1 樓買海鮮，2 樓代客料理" },
+        { time: "15:30", name: "飯店 check-in、停好車，接下來都用走的", type: "stay", note: "選有停車場的飯店" },
+        { time: "16:00", name: "Fontana Gelato 山苦瓜冰淇淋", place: "fontana", type: "food", note: "10:30–21:30；山苦瓜口味可能是季節限定，要先確認" },
+        { time: "16:45", name: "花商 花生豆腐", place: "hanasho", type: "food", note: "新天地市場通；營業時間要確認，可能比較早打烊" },
+        { time: "17:30", name: "鹽屋 雪鹽冰淇淋", place: "shioya", type: "food", note: "櫃台有各種鹽可以自己加；國際通入口的雪塩さんど也有賣" },
+        { time: "18:00", name: "從牧志站搭單軌電車 2 站 → Petaluna 新都心本店買精油", place: "petalunaN", type: "shop", note: "旁邊有 DFS 和 San-A Main Place；營業時間要確認" },
+        { time: "19:30", name: "牧志公設市場 海鮮晚餐", place: "makishi", type: "food", note: "1 樓買海鮮，2 樓代客料理" },
         { time: "20:30", name: "國際通 散步逛街", place: "kokusai", type: "shop" }
       ]
     },
@@ -67,7 +79,9 @@ window.TRIP = {
         { time: "11:00", name: "知念岬公園看海", place: "chinen", type: "spot" },
         { time: "12:00", name: "濱邊的茶屋 海景午餐", place: "hamabe", type: "food", note: "熱門，可能需候位" },
         { time: "14:00", name: "新原海灘 玩水・玻璃船", place: "mibaru", type: "spot" },
-        { time: "17:30", name: "北谷美國村、日落海灘看夕陽", place: "american", type: "shop", note: "晚餐在美國村" }
+        { time: "16:15", name: "Petaluna 北谷 Sunset 店：天然精油調香水", place: "petalunaC", type: "shop", note: "30–45 分鐘，¥3,850；要確認需不需要預約" },
+        { time: "17:30", name: "北谷美國村、日落海灘看夕陽", place: "american", type: "shop" },
+        { time: "19:00", name: "WaGyu Café KAPUKA 和牛晚餐", place: "kapuka", type: "food", note: "美浜 Makai Resort 北谷 1 樓，看得到海；9:00–22:00；人多，建議打電話訂位；可刷卡" }
       ]
     },
     {
@@ -79,6 +93,7 @@ window.TRIP = {
         { time: "10:30", name: "平安座島 Boulangerie Cafe Yamashita", place: "yamashita", type: "food", note: "招牌海鹽紅豆麵包（ぬちあんぱん）" },
         { time: "11:30", name: "伊計海灘 玩水、放鬆", place: "ikei", type: "spot", note: "珊瑚礁海灣，需入場費" },
         { time: "15:00", name: "濱比嘉島 シルミチュー、漁村散步", place: "hamahiga", type: "spot", note: "可去おしゃべりおばあカフェ喝杯飲料" },
+        { time: "16:45", name: "Fluffy Coconut 馬拉薩達", place: "fluffy", type: "food", note: "在胡屋（沖繩市），從濱比嘉島回程順路，到 AEON 大約 10 分鐘；有砂糖、香草鮮奶油、起司奶油口味；可用 PayPay；開門時常排隊，下午可能賣完，營業時間和地址要先確認" },
         { time: "18:00", name: "AEON MALL Rycom 逛街、晚餐", place: "aeon", type: "shop" }
       ]
     },
@@ -88,8 +103,8 @@ window.TRIP = {
       stay: "北谷",
       items: [
         { time: "09:00", name: "真榮田岬・青之洞窟浮潛（選配）", place: "bluecave", type: "spot", note: "需預約，視海況；不浮潛可看海" },
-        { time: "13:00", name: "殘波岬 燈塔與斷崖", place: "zanpa", type: "spot" },
-        { time: "14:30", name: "回北谷休息、泳池放空", type: "stay", note: "4/29 昭和之日，黃金週開始，車多" },
+        { time: "11:00", name: "琉球村：古民家、太鼓舞表演、午餐", place: "ryukyumura", type: "spot", note: "9:30–17:00（16:00 前要入園），離青之洞窟大約 5 分鐘；4/29 昭和之日，黃金週開始，人多" },
+        { time: "15:00", name: "殘波岬 燈塔與斷崖", place: "zanpa", type: "spot", note: "開車到 BANTA 大約 10 分鐘" },
         { time: "17:30", name: "⭐ BANTA CAFE 看夕陽", place: "banta", type: "food", note: "日落約 19:10；最後點餐為日落時間" },
         { time: "19:30", name: "OLU Grill 鐵板燒晚餐（選配）", place: "banta", type: "food", note: "在 BANTA CAFE 旁，可網路預約" }
       ]
@@ -125,7 +140,8 @@ window.TRIP = {
       items: [
         { time: "09:00", name: "瀨底島退房，走高速道路南下", type: "move", note: "約 1 小時 40 分" },
         { time: "11:00", name: "Ashibinaa Outlet 購物", place: "ashibinaa", type: "shop", note: "離機場近，適合最後一天" },
-        { time: "14:00", name: "加油、還車、前往機場", place: "oka", type: "move", note: "時間依回程航班調整；黃金週預留多一點時間" }
+        { time: "13:00", name: "瀨長島 Umikaji Terrace 午餐、看飛機", place: "senaga", type: "spot", note: "離機場大約 10 分鐘；白色階梯小店" },
+        { time: "14:30", name: "加油、還車、前往機場", place: "oka", type: "move", note: "時間依回程航班調整；黃金週預留多一點時間；機場連結航廈也有塩屋" }
       ]
     }
   ],
@@ -172,7 +188,8 @@ window.TRIP = {
 
   // ---------- 行前清單（勾選狀態存在瀏覽器中） ----------
   checklist: [
-    { group: "盡早預訂（黃金週）", items: ["租車", "住宿：那霸・北谷・瀨底", "機票", "美麗海水族館門票", "OLU Grill 晚餐（選配）", "青之洞窟浮潛（選配）"] },
+    { group: "盡早預訂（黃金週）", items: ["租車", "住宿：那霸・北谷・瀨底", "機票", "美麗海水族館門票", "OLU Grill 晚餐（選配）", "青之洞窟浮潛（選配）", "Petaluna 北谷調香體驗（確認需不需要預約）"] },
+    { group: "出發前確認", items: ["Fontana Gelato 山苦瓜口味是否供應", "花商、鹽屋、Petaluna 的營業時間", "Fluffy Coconut 地址、營業時間、會不會提早賣完", "WaGyu Café KAPUKA 4/27 晚餐訂位", "琉球村營業時間與門票"] },
     { group: "證件", items: ["護照（效期 6 個月以上）", "台灣駕照＋日文譯本", "Visit Japan Web 登錄", "旅遊保險"] },
     { group: "隨身物品", items: ["日圓・信用卡", "網卡 / eSIM", "充電器・行動電源・車用充電線", "防曬乳・墨鏡・帽子", "泳衣・拖鞋・浮潛用具", "薄外套"] }
   ],
