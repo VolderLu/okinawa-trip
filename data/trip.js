@@ -50,6 +50,9 @@ window.TRIP = {
     petalunaC: { name: "Petaluna 北谷 Sunset 店",  q: "ペタルーナ 北谷サンセット店",   lat: 26.3150, lng: 127.7555, type: "shop" },
     kapuka:    { name: "WaGyu Café KAPUKA",        q: "WaGyu-Cafe KAPUKA 北谷",        lat: 26.3205, lng: 127.7535, type: "food" },
     fluffy:    { name: "Fluffy Coconut（馬拉薩達）", q: "Fluffy Coconut マラサダ 沖縄市", lat: 26.3340, lng: 127.8030, type: "food" },
+    fumichan:  { name: "お食事処 文ちゃん",        q: "お食事処 文ちゃん 古宇利島",    lat: 26.6972, lng: 128.0203, type: "food" },
+    misato:    { name: "首里茶房 美里うどぅん",    q: "首里茶房 美里うどぅん",         lat: 26.2196, lng: 127.7196, type: "food" },
+    shuri:     { name: "首里城公園",               q: "首里城公園",                   lat: 26.2170, lng: 127.7195, type: "spot" },
     ryukyumura:{ name: "琉球村",                   q: "琉球村 恩納村",                 lat: 26.4277, lng: 127.7736, type: "spot" }
   },
 
@@ -128,20 +131,21 @@ window.TRIP = {
       items: [
         { time: "10:00", name: "開車過古宇利大橋", place: "kouri", type: "spot", note: "細節待排（見 spots/north.md）" },
         { time: "11:00", name: "Tinu 海灘・心形岩", place: "tinu", type: "spot", note: "退潮時比較好拍" },
-        { time: "12:30", name: "島上午餐：蝦蝦飯", type: "food" },
+        { time: "12:30", name: "⭐ お食事処 文ちゃん 午餐", place: "fumichan", type: "food", note: "在高處，看得到大橋；11:00–18:00，週三公休；上菜慢，要留 75 分鐘；有網站標示已關店，出發前一定要打電話確認；5 月不建議點海膽丼；備案是しらさ食堂或 KOURI SHRIMP（見 spots/north.md）" },
         { time: "14:00", name: "海灘放空、島上咖啡廳", type: "spot" },
         { time: "17:30", name: "回瀨底島，度假村晚餐", type: "stay" }
       ]
     },
     {
-      title: "Outlet 最後採買・返程",
-      area: "那霸",
+      title: "首里午餐・Outlet 採買・返程",
+      area: "首里 → 那霸",
       stay: "",
       items: [
-        { time: "09:00", name: "瀨底島退房，走高速道路南下", type: "move", note: "約 1 小時 40 分" },
-        { time: "11:00", name: "Ashibinaa Outlet 購物", place: "ashibinaa", type: "shop", note: "離機場近，適合最後一天" },
-        { time: "13:00", name: "瀨長島 Umikaji Terrace 午餐、看飛機", place: "senaga", type: "spot", note: "離機場大約 10 分鐘；白色階梯小店" },
-        { time: "14:30", name: "加油、還車、前往機場", place: "oka", type: "move", note: "時間依回程航班調整；黃金週預留多一點時間；機場連結航廈也有塩屋" }
+        { time: "09:00", name: "瀨底島退房，走高速道路南下", type: "move", note: "約 1 小時 30 分，在那霸 IC 下高速公路" },
+        { time: "11:00", name: "⭐ 首里茶房 美里うどぅん 午餐", place: "misato", type: "food", note: "11:00 開門，建議一開門就到；人氣第一是美里御殿沖繩麵，也有海葡萄丼；午餐大約 ¥1,000；營業到 16:00 或 18:00（資料不一致，要確認）" },
+        { time: "12:15", name: "首里城公園散步（選配）", place: "shuri", type: "spot", note: "開車大約 5 分鐘" },
+        { time: "13:15", name: "Ashibinaa Outlet 購物", place: "ashibinaa", type: "shop", note: "離機場近，適合最後一天" },
+        { time: "14:45", name: "加油、還車、前往機場", place: "oka", type: "move", note: "時間依回程航班調整；黃金週預留多一點時間；航班比較晚的話，可以加去瀨長島 Umikaji Terrace；機場連結航廈也有塩屋" }
       ]
     }
   ],
@@ -189,7 +193,7 @@ window.TRIP = {
   // ---------- 行前清單（勾選狀態存在瀏覽器中） ----------
   checklist: [
     { group: "盡早預訂（黃金週）", items: ["租車", "住宿：那霸・北谷・瀨底", "機票", "美麗海水族館門票", "OLU Grill 晚餐（選配）", "青之洞窟浮潛（選配）", "Petaluna 北谷調香體驗（確認需不需要預約）"] },
-    { group: "出發前確認", items: ["Fontana Gelato 山苦瓜口味是否供應", "花商、鹽屋、Petaluna 的營業時間", "Fluffy Coconut 地址、營業時間、會不會提早賣完", "WaGyu Café KAPUKA 4/27 晚餐訂位", "琉球村營業時間與門票"] },
+    { group: "出發前確認", items: ["Fontana Gelato 山苦瓜口味是否供應", "花商、鹽屋、Petaluna 的營業時間", "Fluffy Coconut 地址、營業時間、會不會提早賣完", "WaGyu Café KAPUKA 4/27 晚餐訂位", "お食事処 文ちゃん 還有沒有營業（打電話確認）", "首里茶房 美里うどぅん 5/2（日）營業時間", "琉球村營業時間與門票"] },
     { group: "證件", items: ["護照（效期 6 個月以上）", "台灣駕照＋日文譯本", "Visit Japan Web 登錄", "旅遊保險"] },
     { group: "隨身物品", items: ["日圓・信用卡", "網卡 / eSIM", "充電器・行動電源・車用充電線", "防曬乳・墨鏡・帽子", "泳衣・拖鞋・浮潛用具", "薄外套"] }
   ],
