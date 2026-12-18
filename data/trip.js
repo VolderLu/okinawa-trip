@@ -53,6 +53,8 @@ window.TRIP = {
     fumichan:  { name: "お食事処 文ちゃん",        q: "お食事処 文ちゃん 古宇利島",    lat: 26.6972, lng: 128.0203, type: "food" },
     misato:    { name: "首里茶房 美里うどぅん",    q: "首里茶房 美里うどぅん",         lat: 26.2196, lng: 127.7196, type: "food" },
     shuri:     { name: "首里城公園",               q: "首里城公園",                   lat: 26.2170, lng: 127.7195, type: "spot" },
+    dearokinawa:{ name: "DEAR OKINAWA（機場陶器選物店）", q: "DEAR OKINAWA 那覇空港",   lat: 26.2066, lng: 127.6500, type: "shop" },
+    sanai:     { name: "San-A 那霸 Main Place",    q: "サンエー那覇メインプレイス",    lat: 26.2227, lng: 127.6970, type: "shop" },
     ryukyumura:{ name: "琉球村",                   q: "琉球村 恩納村",                 lat: 26.4277, lng: 127.7736, type: "spot" }
   },
 
@@ -63,14 +65,18 @@ window.TRIP = {
       area: "那霸",
       stay: "那霸市區（1 晚）",
       items: [
-        { time: "14:00", name: "抵達那霸機場、取車", place: "oka", type: "move", note: "時間依航班調整；租車公司接駁車在機場外" },
-        { time: "15:30", name: "飯店 check-in、停好車，接下來都用走的", type: "stay", note: "選有停車場的飯店" },
-        { time: "16:00", name: "Fontana Gelato 山苦瓜冰淇淋", place: "fontana", type: "food", note: "10:30–21:30；山苦瓜口味可能是季節限定，要先確認" },
-        { time: "16:45", name: "花商 花生豆腐", place: "hanasho", type: "food", note: "新天地市場通；營業時間要確認，可能比較早打烊" },
-        { time: "17:30", name: "鹽屋 雪鹽冰淇淋", place: "shioya", type: "food", note: "櫃台有各種鹽可以自己加；國際通入口的雪塩さんど也有賣" },
-        { time: "18:00", name: "從牧志站搭單軌電車 2 站 → Petaluna 新都心本店買精油", place: "petalunaN", type: "shop", note: "旁邊有 DFS 和 San-A Main Place；營業時間要確認" },
-        { time: "19:30", name: "牧志公設市場 海鮮晚餐", place: "makishi", type: "food", note: "1 樓買海鮮，2 樓代客料理" },
-        { time: "20:30", name: "國際通 散步逛街", place: "kokusai", type: "shop" }
+        { time: "14:00", name: "抵達那霸機場", place: "oka", type: "move", note: "時間依航班調整" },
+        { time: "14:15", name: "DEAR OKINAWA 逛陶器", place: "dearokinawa", type: "shop", note: "連結航廈 2 樓 YUINICHI St.，在 Cocokara Fine 和黑船之間；7:00–20:30，不定休；可刷卡、PayPay" },
+        { time: "14:45", name: "mille mele 那霸機場店 買蘋果派", place: "oka", type: "food", note: "主打「世界第一蘋果派」；網路上查不到這間店在機場哪一區，到現場再看樓層介紹" },
+        { time: "15:15", name: "取車", place: "oka", type: "move", note: "租車公司接駁車在機場外" },
+        { time: "16:00", name: "飯店 check-in、停好車，接下來都用走的", type: "stay", note: "選有停車場的飯店" },
+        { time: "16:30", name: "Fontana Gelato 山苦瓜冰淇淋", place: "fontana", type: "food", note: "10:30–21:30；山苦瓜口味可能是季節限定，要先確認" },
+        { time: "17:15", name: "花商 花生豆腐", place: "hanasho", type: "food", note: "新天地市場通；營業時間要確認，可能比較早打烊" },
+        { time: "18:00", name: "鹽屋 雪鹽冰淇淋", place: "shioya", type: "food", note: "櫃台有各種鹽可以自己加；國際通入口的雪塩さんど也有賣" },
+        { time: "18:30", name: "從牧志站搭單軌電車 2 站 → Petaluna 新都心本店買精油", place: "petalunaN", type: "shop", note: "營業時間要確認" },
+        { time: "19:00", name: "San-A 那霸 Main Place 超市：鹽昆布、萬用調味料", place: "sanai", type: "shop", note: "就在 Petaluna 旁；9:00–22:00，1 樓食品館開到 23:00，有沖繩特產區" },
+        { time: "20:00", name: "搭單軌電車回牧志 → 牧志公設市場 海鮮晚餐", place: "makishi", type: "food", note: "1 樓買海鮮，2 樓代客料理；店家打烊時間要確認，太晚的話改在國際通吃" },
+        { time: "21:00", name: "國際通 散步逛街", place: "kokusai", type: "shop" }
       ]
     },
     {
@@ -193,7 +199,7 @@ window.TRIP = {
   // ---------- 行前清單（勾選狀態存在瀏覽器中） ----------
   checklist: [
     { group: "盡早預訂（黃金週）", items: ["租車", "住宿：那霸・北谷・瀨底", "機票", "美麗海水族館門票", "OLU Grill 晚餐（選配）", "青之洞窟浮潛（選配）", "Petaluna 北谷調香體驗（確認需不需要預約）"] },
-    { group: "出發前確認", items: ["Fontana Gelato 山苦瓜口味是否供應", "花商、鹽屋、Petaluna 的營業時間", "Fluffy Coconut 地址、營業時間、會不會提早賣完", "WaGyu Café KAPUKA 4/27 晚餐訂位", "お食事処 文ちゃん 還有沒有營業（打電話確認）", "首里茶房 美里うどぅん 5/2（日）營業時間", "琉球村營業時間與門票"] },
+    { group: "出發前確認", items: ["Fontana Gelato 山苦瓜口味是否供應", "mille mele 那霸機場店的位置和營業時間", "DEAR OKINAWA 4/26 有沒有開（看 IG）", "花商、鹽屋、Petaluna 的營業時間", "Fluffy Coconut 地址、營業時間、會不會提早賣完", "WaGyu Café KAPUKA 4/27 晚餐訂位", "お食事処 文ちゃん 還有沒有營業（打電話確認）", "首里茶房 美里うどぅん 5/2（日）營業時間", "琉球村營業時間與門票"] },
     { group: "證件", items: ["護照（效期 6 個月以上）", "台灣駕照＋日文譯本", "Visit Japan Web 登錄", "旅遊保險"] },
     { group: "隨身物品", items: ["日圓・信用卡", "網卡 / eSIM", "充電器・行動電源・車用充電線", "防曬乳・墨鏡・帽子", "泳衣・拖鞋・浮潛用具", "薄外套"] }
   ],
