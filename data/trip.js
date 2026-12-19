@@ -9,10 +9,10 @@ window.TRIP = {
   title: "沖繩 7 天自駕慢旅",
   subtitle: "看海・放鬆・美食・購物・自然",
   // 有內容時會在首頁顯示提醒橫幅；不需要時改成 "" 即可
-  notice: "日期 4/17–4/23，避開日本黃金週（4/29 起）。機票、住宿確定後再填入。",
+  notice: "日期 4/17–4/23，避開日本黃金週（4/29 起）。5 人、台中出發，優先選星宇（尚未訂票）。住宿候選原本以 2 人查價，要用 5 人重查。",
   start: "2027-04-17", // YYYY-MM-DD
   end: "2027-04-23",
-  people: 2,
+  people: 5,
   currency: "TWD",
 
   // ---------- 地點（行程與地圖共用） ----------
@@ -65,18 +65,18 @@ window.TRIP = {
       area: "那霸",
       stay: "那霸市區（1 晚）",
       items: [
-        { time: "14:00", name: "抵達那霸機場", place: "oka", type: "move", note: "時間依航班調整" },
-        { time: "14:15", name: "DEAR OKINAWA 逛陶器", place: "dearokinawa", type: "shop", note: "連結航廈 2 樓 YUINICHI St.，在 Cocokara Fine 和黑船之間；7:00–20:30，不定休；可刷卡、PayPay" },
-        { time: "14:45", name: "mille mele 那霸機場店 買蘋果派", place: "oka", type: "food", note: "主打「世界第一蘋果派」；網路上查不到這間店在機場哪一區，到現場再看樓層介紹" },
-        { time: "15:15", name: "取車", place: "oka", type: "move", note: "租車公司接駁車在機場外" },
-        { time: "16:00", name: "飯店 check-in、停好車，接下來都用走的", type: "stay", note: "選有停車場的飯店" },
-        { time: "16:30", name: "Fontana Gelato 山苦瓜冰淇淋", place: "fontana", type: "food", note: "10:30–21:30；山苦瓜口味可能是季節限定，要先確認" },
-        { time: "17:15", name: "花商 花生豆腐", place: "hanasho", type: "food", note: "新天地市場通；營業時間要確認，可能比較早打烊" },
-        { time: "18:00", name: "鹽屋 雪鹽冰淇淋", place: "shioya", type: "food", note: "櫃台有各種鹽可以自己加；國際通入口的雪塩さんど也有賣" },
-        { time: "18:30", name: "從牧志站搭單軌電車 2 站 → Petaluna 新都心本店買精油", place: "petalunaN", type: "shop", note: "營業時間要確認" },
-        { time: "19:00", name: "San-A 那霸 Main Place 超市：鹽昆布、萬用調味料", place: "sanai", type: "shop", note: "就在 Petaluna 旁；9:00–22:00，1 樓食品館開到 23:00，有沖繩特產區" },
-        { time: "20:00", name: "搭單軌電車回牧志 → 牧志公設市場 海鮮晚餐", place: "makishi", type: "food", note: "1 樓買海鮮，2 樓代客料理；店家打烊時間要確認，太晚的話改在國際通吃" },
-        { time: "21:00", name: "國際通 散步逛街", place: "kokusai", type: "shop" }
+        { time: "15:45", name: "抵達那霸機場", place: "oka", type: "move", note: "星宇 JX302（台中 13:10 出發，尚未訂票）；入境、領行李約抓 45 分鐘" },
+        { time: "16:30", name: "DEAR OKINAWA 逛陶器", place: "dearokinawa", type: "shop", note: "連結航廈 2 樓 YUINICHI St.，在 Cocokara Fine 和黑船之間；7:00–20:30，不定休；可刷卡、PayPay" },
+        { time: "16:50", name: "mille mele 那霸機場店 買蘋果派", place: "oka", type: "food", note: "主打「世界第一蘋果派」；網路上查不到這間店在機場哪一區，到現場再看樓層介紹" },
+        { time: "17:10", name: "取車", place: "oka", type: "move", note: "租車公司接駁車在機場外；要先確認取車櫃台幾點關" },
+        { time: "18:00", name: "飯店 check-in、停好車，接下來都用走的", type: "stay", note: "選有停車場的飯店" },
+        { time: "18:20", name: "Fontana Gelato 山苦瓜冰淇淋", place: "fontana", type: "food", note: "10:30–21:30；山苦瓜口味可能是季節限定，要先確認" },
+        { time: "18:35", name: "花商 花生豆腐（選配）", place: "hanasho", type: "food", note: "新天地市場通；營業時間要確認，這時可能已經打烊" },
+        { time: "18:45", name: "鹽屋 雪鹽冰淇淋", place: "shioya", type: "food", note: "櫃台有各種鹽可以自己加；國際通入口的雪塩さんど也有賣" },
+        { time: "19:05", name: "從牧志站搭單軌電車 2 站 → Petaluna 新都心本店買精油", place: "petalunaN", type: "shop", note: "營業時間要確認" },
+        { time: "19:40", name: "San-A 那霸 Main Place 超市：鹽昆布、萬用調味料", place: "sanai", type: "shop", note: "就在 Petaluna 旁；9:00–22:00，1 樓食品館開到 23:00，有沖繩特產區" },
+        { time: "20:15", name: "搭單軌電車回牧志 → 牧志公設市場 海鮮晚餐", place: "makishi", type: "food", note: "1 樓買海鮮，2 樓代客料理；店家打烊時間要確認，太晚的話改在國際通吃" },
+        { time: "21:15", name: "國際通 散步逛街", place: "kokusai", type: "shop" }
       ]
     },
     {
@@ -143,29 +143,30 @@ window.TRIP = {
       ]
     },
     {
-      title: "首里午餐・Outlet 採買・返程",
+      title: "首里午餐・返程",
       area: "首里 → 那霸",
       stay: "",
       items: [
         { time: "09:00", name: "本部退房，走高速道路南下", type: "move", note: "約 1 小時 30 分，在那霸 IC 下高速公路" },
         { time: "11:00", name: "⭐ 首里茶房 美里うどぅん 午餐", place: "misato", type: "food", note: "11:00 開門，建議一開門就到；人氣第一是美里御殿沖繩麵，也有海葡萄丼；午餐大約 ¥1,000；營業到 16:00 或 18:00（資料不一致，要確認）" },
-        { time: "12:15", name: "首里城公園散步（選配）", place: "shuri", type: "spot", note: "開車大約 5 分鐘" },
-        { time: "13:15", name: "Ashibinaa Outlet 購物", place: "ashibinaa", type: "shop", note: "離機場近，適合最後一天" },
-        { time: "14:45", name: "加油、還車、前往機場", place: "oka", type: "move", note: "時間依回程航班調整；航班比較晚的話，可以加去瀨長島 Umikaji Terrace；機場連結航廈也有塩屋" }
+        { time: "12:15", name: "首里城公園散步", place: "shuri", type: "spot", note: "開車大約 5 分鐘；和 Outlet 二選一，13:15 前離開" },
+        { time: "12:30", name: "或改去 Ashibinaa Outlet 快速採買（選配）", place: "ashibinaa", type: "shop", note: "和首里城公園二選一；離機場近，13:30 前離開" },
+        { time: "13:45", name: "加油、還車、搭接駁車", place: "oka", type: "move", note: "5 人還車和搬行李要多留時間" },
+        { time: "14:45", name: "抵達機場報到", place: "oka", type: "move", note: "星宇 16:45 起飛，17:25 到台中（尚未訂票）；機場連結航廈也有塩屋" }
       ]
     }
   ],
 
   // ---------- 交通 ----------
   flights: [
-    { leg: "去程 4/17", airline: "待定", flight: "", from: "TPE", to: "OKA", depart: "", arrive: "", price: null },
-    { leg: "回程 4/23", airline: "待定", flight: "", from: "OKA", to: "TPE", depart: "", arrive: "", price: null }
+    { leg: "去程 4/17", airline: "星宇（優先，未訂）", flight: "JX302", from: "RMQ", to: "OKA", depart: "13:10", arrive: "15:45", price: null },
+    { leg: "回程 4/23", airline: "星宇（優先，未訂）", flight: "航班待確認", from: "OKA", to: "RMQ", depart: "16:45", arrive: "17:25", price: null }
   ],
   car: {
     company: "待定",
     pickup: "那霸機場 4/17",
     dropoff: "那霸機場 4/23",
-    model: "小型車即可（2 人＋行李）",
+    model: "7–8 人座廂型車（5 人＋行李）",
     price: null,
     notes: [
       "4 月中旬不是日本連假，但熱門車型還是建議早訂",
@@ -183,17 +184,17 @@ window.TRIP = {
   stays: [
     { nights: "4/17（1 晚）", name: "待定", area: "那霸市區", price: null, checkin: "", checkout: "", place: null },
     { nights: "4/18–4/20（3 晚）", name: "待定", area: "北谷（美國村附近）", price: null, checkin: "", checkout: "", place: null },
-    { nights: "4/21–4/22（2 晚）", name: "候選（每晚約價，見 spots/stays-motobu.md）：ADAN RESORT 風 Fu NT$4,430／Lalamare 古宇利 NT$3,970／Mr.KINJO 本部 NT$3,000／Costa Bella（4 月尚未開放預約）", area: "本部半島", price: null, checkin: "", checkout: "", place: null }
+    { nights: "4/21–4/22（2 晚）", name: "候選（2 人 1 間房的每晚約價，5 人要重查，見 spots/stays-motobu.md）：ADAN RESORT 風 Fu NT$4,430／Lalamare 古宇利 NT$3,970／Mr.KINJO 本部 NT$3,000／Costa Bella（4 月尚未開放預約）", area: "本部半島", price: null, checkin: "", checkout: "", place: null }
   ],
 
-  // ---------- 預算（2 人粗估，單位為 currency；確定後改成實際數字） ----------
+  // ---------- 預算（5 人粗估：機票約每人 11,400；租車改大車為估計；其他由 2 人版按人數放大，單位為 currency；確定後改成實際數字） ----------
   budget: [
-    { item: "機票", planned: 24000, actual: null },
-    { item: "住宿", planned: 40000, actual: null },
-    { item: "租車・油・ETC", planned: 13000, actual: null },
-    { item: "餐飲", planned: 18000, actual: null },
-    { item: "門票・活動", planned: 6000, actual: null },
-    { item: "購物", planned: 15000, actual: null }
+    { item: "機票", planned: 57000, actual: null },
+    { item: "住宿", planned: 100000, actual: null },
+    { item: "租車・油・ETC", planned: 20000, actual: null },
+    { item: "餐飲", planned: 45000, actual: null },
+    { item: "門票・活動", planned: 15000, actual: null },
+    { item: "購物", planned: 37500, actual: null }
   ],
 
   // ---------- 行前清單（勾選狀態存在瀏覽器中） ----------
