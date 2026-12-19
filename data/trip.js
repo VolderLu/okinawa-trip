@@ -114,32 +114,32 @@ window.TRIP = {
         { time: "09:00", name: "真榮田岬・青之洞窟浮潛（選配）", place: "bluecave", type: "spot", note: "需預約，視海況；不浮潛可看海" },
         { time: "11:00", name: "琉球村：古民家、太鼓舞表演、午餐", place: "ryukyumura", type: "spot", note: "9:30–17:00（16:00 前要入園），離青之洞窟大約 5 分鐘" },
         { time: "15:00", name: "殘波岬 燈塔與斷崖", place: "zanpa", type: "spot", note: "開車到 BANTA 大約 10 分鐘" },
-        { time: "17:30", name: "⭐ BANTA CAFE 看夕陽", place: "banta", type: "food", note: "日落約 19:10；最後點餐為日落時間" },
+        { time: "17:30", name: "⭐ BANTA CAFE 看夕陽", place: "banta", type: "food", note: "日落約 19:05（待確認）；最後點餐為日落時間" },
         { time: "19:30", name: "OLU Grill 鐵板燒晚餐（選配）", place: "banta", type: "food", note: "在 BANTA CAFE 旁，可網路預約" }
       ]
     },
     {
       title: "美麗海・瀨底島夕陽",
       area: "本部半島",
-      stay: "瀨底島（2 晚）",
+      stay: "本部（2 晚）",
       items: [
         { time: "08:30", name: "北谷退房，走高速道路北上", type: "move", note: "約 1 小時 30 分" },
         { time: "10:00", name: "沖繩美麗海水族館", place: "churaumi", type: "spot", note: "先買好票，早點到人比較少" },
         { time: "13:00", name: "備瀨福木林道 散步・午餐", place: "bise", type: "spot", note: "可租腳踏車" },
         { time: "15:30", name: "瀨底大橋・Anchi 海灘拍照", place: "sesokobr", type: "spot", note: "車停橋頭停車場；海流快，不游泳" },
-        { time: "17:00", name: "入住瀨底島，瀨底海灘看夕陽", place: "sesoko", type: "spot", note: "4 月下旬開放，有防水母網" }
+        { time: "17:00", name: "入住，瀨底海灘看夕陽", place: "sesoko", type: "spot", note: "有防水母網；4/21 是否已開放游泳要確認" }
       ]
     },
     {
       title: "古宇利島一整天",
       area: "古宇利島",
-      stay: "瀨底島",
+      stay: "本部",
       items: [
         { time: "10:00", name: "開車過古宇利大橋", place: "kouri", type: "spot", note: "細節待排（見 spots/north.md）" },
         { time: "11:00", name: "Tinu 海灘・心形岩", place: "tinu", type: "spot", note: "4/22 大潮，乾潮 13:42，中午前後岩場露出很多，可以走下去；穿防滑鞋" },
         { time: "12:30", name: "⭐ お食事処 文ちゃん 午餐", place: "fumichan", type: "food", note: "在高處，看得到大橋；11:00–18:00，週三公休；上菜慢，要留 75 分鐘；有網站標示已關店，出發前一定要打電話確認；4 月吃不到在地海膽，不建議點海膽丼；備案是しらさ食堂或 KOURI SHRIMP（見 spots/north.md）" },
         { time: "14:00", name: "海灘放空、島上咖啡廳", type: "spot" },
-        { time: "17:30", name: "回瀨底島，度假村晚餐", type: "stay" }
+        { time: "17:30", name: "回住宿，晚餐", type: "stay" }
       ]
     },
     {
@@ -147,7 +147,7 @@ window.TRIP = {
       area: "首里 → 那霸",
       stay: "",
       items: [
-        { time: "09:00", name: "瀨底島退房，走高速道路南下", type: "move", note: "約 1 小時 30 分，在那霸 IC 下高速公路" },
+        { time: "09:00", name: "本部退房，走高速道路南下", type: "move", note: "約 1 小時 30 分，在那霸 IC 下高速公路" },
         { time: "11:00", name: "⭐ 首里茶房 美里うどぅん 午餐", place: "misato", type: "food", note: "11:00 開門，建議一開門就到；人氣第一是美里御殿沖繩麵，也有海葡萄丼；午餐大約 ¥1,000；營業到 16:00 或 18:00（資料不一致，要確認）" },
         { time: "12:15", name: "首里城公園散步（選配）", place: "shuri", type: "spot", note: "開車大約 5 分鐘" },
         { time: "13:15", name: "Ashibinaa Outlet 購物", place: "ashibinaa", type: "shop", note: "離機場近，適合最後一天" },
@@ -183,7 +183,7 @@ window.TRIP = {
   stays: [
     { nights: "4/17（1 晚）", name: "待定", area: "那霸市區", price: null, checkin: "", checkout: "", place: null },
     { nights: "4/18–4/20（3 晚）", name: "待定", area: "北谷（美國村附近）", price: null, checkin: "", checkout: "", place: null },
-    { nights: "4/21–4/22（2 晚）", name: "候選：瀨底希爾頓度假村", area: "瀨底島", price: null, checkin: "", checkout: "", place: "sesoko" }
+    { nights: "4/21–4/22（2 晚）", name: "候選（每晚約價，見 spots/stays-motobu.md）：ADAN RESORT 風 Fu NT$4,430／Lalamare 古宇利 NT$3,970／Mr.KINJO 本部 NT$3,000／Costa Bella（4 月尚未開放預約）", area: "本部半島", price: null, checkin: "", checkout: "", place: null }
   ],
 
   // ---------- 預算（2 人粗估，單位為 currency；確定後改成實際數字） ----------
@@ -198,7 +198,7 @@ window.TRIP = {
 
   // ---------- 行前清單（勾選狀態存在瀏覽器中） ----------
   checklist: [
-    { group: "盡早預訂", items: ["租車", "住宿：那霸・北谷・瀨底", "機票", "美麗海水族館門票", "OLU Grill 晚餐（選配）", "青之洞窟浮潛（選配）", "Petaluna 北谷調香體驗（確認需不需要預約）"] },
+    { group: "盡早預訂", items: ["租車", "住宿：那霸・北谷・本部（Costa Bella 開放 4 月預約後比價）", "機票", "美麗海水族館門票", "OLU Grill 晚餐（選配）", "青之洞窟浮潛（選配）", "Petaluna 北谷調香體驗（確認需不需要預約）"] },
     { group: "出發前確認", items: ["Fontana Gelato 山苦瓜口味是否供應", "mille mele 那霸機場店的位置和營業時間", "DEAR OKINAWA 4/17（六） 有沒有開（看 IG）", "花商、鹽屋、Petaluna 的營業時間", "Fluffy Coconut 地址、營業時間、會不會提早賣完", "WaGyu Café KAPUKA 4/18（日）晚餐訂位", "お食事処 文ちゃん 還有沒有營業（打電話確認）", "首里茶房 美里うどぅん 4/23（五）營業時間", "琉球村營業時間與門票"] },
     { group: "證件", items: ["護照（效期 6 個月以上）", "台灣駕照＋日文譯本", "Visit Japan Web 登錄", "旅遊保險"] },
     { group: "隨身物品", items: ["日圓・信用卡", "網卡 / eSIM", "充電器・行動電源・車用充電線", "防曬乳・墨鏡・帽子", "泳衣・拖鞋・浮潛用具", "薄外套"] }
