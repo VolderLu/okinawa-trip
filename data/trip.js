@@ -52,6 +52,7 @@ window.TRIP = {
     fluffy:    { name: "Fluffy Coconut（馬拉薩達）", q: "Fluffy Coconut マラサダ 沖縄市", lat: 26.3340, lng: 127.8030, type: "food" },
     fumichan:  { name: "お食事処 文ちゃん",        q: "お食事処 文ちゃん 古宇利島",    lat: 26.6972, lng: 128.0203, type: "food" },
     misato:    { name: "首里茶房 美里うどぅん",    q: "首里茶房 美里うどぅん",         lat: 26.2196, lng: 127.7196, type: "food" },
+    shikinaen: { name: "識名園",                   q: "識名園",                       lat: 26.2036, lng: 127.7130, type: "spot" },
     shuri:     { name: "首里城公園",               q: "首里城公園",                   lat: 26.2170, lng: 127.7195, type: "spot" },
     dearokinawa:{ name: "DEAR OKINAWA（機場陶器選物店）", q: "DEAR OKINAWA 那覇空港",   lat: 26.2066, lng: 127.6500, type: "shop" },
     sanai:     { name: "San-A 那霸 Main Place",    q: "サンエー那覇メインプレイス",    lat: 26.2227, lng: 127.6970, type: "shop" },
@@ -70,26 +71,28 @@ window.TRIP = {
         { time: "16:50", name: "mille mele 那霸機場店 買蘋果派", place: "oka", type: "food", note: "主打「世界第一蘋果派」；網路上查不到這間店在機場哪一區，到現場再看樓層介紹" },
         { time: "17:10", name: "取車", place: "oka", type: "move", note: "租車公司接駁車在機場外；要先確認取車櫃台幾點關" },
         { time: "18:00", name: "飯店 check-in、停好車，接下來都用走的", type: "stay", note: "選有停車場的飯店" },
-        { time: "18:20", name: "Fontana Gelato 山苦瓜冰淇淋", place: "fontana", type: "food", note: "10:30–21:30；山苦瓜口味可能是季節限定，要先確認" },
-        { time: "18:35", name: "花商 花生豆腐（選配）", place: "hanasho", type: "food", note: "新天地市場通；營業時間要確認，這時可能已經打烊" },
-        { time: "18:45", name: "鹽屋 雪鹽冰淇淋", place: "shioya", type: "food", note: "櫃台有各種鹽可以自己加；國際通入口的雪塩さんど也有賣" },
-        { time: "19:05", name: "從牧志站搭單軌電車 2 站 → Petaluna 新都心本店買精油", place: "petalunaN", type: "shop", note: "營業時間要確認" },
-        { time: "19:40", name: "San-A 那霸 Main Place 超市：鹽昆布、萬用調味料", place: "sanai", type: "shop", note: "就在 Petaluna 旁；9:00–22:00，1 樓食品館開到 23:00，有沖繩特產區" },
-        { time: "20:15", name: "搭單軌電車回牧志 → 牧志公設市場 海鮮晚餐", place: "makishi", type: "food", note: "1 樓買海鮮，2 樓代客料理；店家打烊時間要確認，太晚的話改在國際通吃" },
-        { time: "21:15", name: "國際通 散步逛街", place: "kokusai", type: "shop" }
+        { time: "18:30", name: "牧志公設市場 海鮮晚餐", place: "makishi", type: "food", note: "1 樓買海鮮，2 樓代客料理；店家打烊時間要確認" },
+        { time: "19:45", name: "Fontana Gelato 山苦瓜冰淇淋", place: "fontana", type: "food", note: "10:30–21:30；山苦瓜口味可能是季節限定，要先確認" },
+        { time: "20:00", name: "花商 花生豆腐（選配）", place: "hanasho", type: "food", note: "新天地市場通；營業時間要確認，這時可能已經打烊" },
+        { time: "20:10", name: "鹽屋 雪鹽冰淇淋", place: "shioya", type: "food", note: "櫃台有各種鹽可以自己加；國際通入口的雪塩さんど也有賣" },
+        { time: "20:30", name: "國際通 散步逛街", place: "kokusai", type: "shop" }
       ]
     },
     {
-      title: "南部海景・海邊咖啡",
-      area: "南部 → 北谷",
+      title: "識名園・首里午餐・南部海景",
+      area: "那霸 → 南部 → 北谷",
       stay: "北谷（3 晚）",
       items: [
-        { time: "09:30", name: "齋場御嶽", place: "sefa", type: "spot", note: "世界遺產，森林與巨岩，步道約 1 小時" },
-        { time: "11:00", name: "知念岬公園看海", place: "chinen", type: "spot" },
-        { time: "12:00", name: "濱邊的茶屋 海景午餐", place: "hamabe", type: "food", note: "熱門，可能需候位" },
-        { time: "14:00", name: "新原海灘 玩水・玻璃船", place: "mibaru", type: "spot" },
-        { time: "16:15", name: "Petaluna 北谷 Sunset 店：天然精油調香水", place: "petalunaC", type: "shop", note: "30–45 分鐘，¥3,850；要確認需不需要預約" },
-        { time: "17:30", name: "北谷美國村、日落海灘看夕陽", place: "american", type: "shop" },
+        { time: "09:00", name: "那霸退房 → San-A 那霸 Main Place 超市：鹽昆布、萬用調味料", place: "sanai", type: "shop", note: "9:00–22:00，1 樓食品館開到 23:00，有沖繩特產區" },
+        { time: "09:30", name: "Petaluna 新都心本店買精油", place: "petalunaN", type: "shop", note: "就在 San-A 旁；營業時間要確認，如果 10:00 才開就和 San-A 對調" },
+        { time: "10:05", name: "識名園", place: "shikinaen", type: "spot", note: "琉球王家庭園，世界遺產；從新都心開車約 20 分鐘，逛約 1 小時；週三公休；開放時間、門票、停車待確認" },
+        { time: "11:15", name: "⭐ 首里茶房 美里うどぅん 午餐", place: "misato", type: "food", note: "從識名園開車約 10–15 分鐘；11:00 開門，週五有營業；人氣第一是美里御殿沖繩麵，也有海葡萄丼；午餐大約 ¥1,000" },
+        { time: "13:00", name: "齋場御嶽", place: "sefa", type: "spot", note: "從首里開車約 45 分鐘；世界遺產，森林與巨岩，步道約 1 小時" },
+        { time: "14:10", name: "知念岬公園看海", place: "chinen", type: "spot" },
+        { time: "14:45", name: "濱邊的茶屋 海景下午茶（選配）", place: "hamabe", type: "food", note: "熱門，可能需候位" },
+        { time: "15:30", name: "新原海灘 玩水・玻璃船", place: "mibaru", type: "spot" },
+        { time: "17:15", name: "Petaluna 北谷 Sunset 店：天然精油調香水", place: "petalunaC", type: "shop", note: "新原到北谷約 1 小時；30–45 分鐘，¥3,850；要確認需不需要預約" },
+        { time: "18:00", name: "北谷美國村、日落海灘看夕陽", place: "american", type: "shop", note: "日落約 18:50" },
         { time: "19:00", name: "WaGyu Café KAPUKA 和牛晚餐", place: "kapuka", type: "food", note: "美浜 Makai Resort 北谷 1 樓，看得到海；9:00–22:00；人多，建議打電話訂位；可刷卡" }
       ]
     },
@@ -143,14 +146,14 @@ window.TRIP = {
       ]
     },
     {
-      title: "首里午餐・返程",
+      title: "首里城・返程",
       area: "首里 → 那霸",
       stay: "",
       items: [
         { time: "09:00", name: "本部退房，走高速道路南下", type: "move", note: "約 1 小時 30 分，在那霸 IC 下高速公路" },
-        { time: "11:00", name: "⭐ 首里茶房 美里うどぅん 午餐", place: "misato", type: "food", note: "11:00 開門，建議一開門就到；人氣第一是美里御殿沖繩麵，也有海葡萄丼；午餐大約 ¥1,000；營業到 16:00 或 18:00（資料不一致，要確認）" },
-        { time: "12:15", name: "首里城公園散步", place: "shuri", type: "spot", note: "開車大約 5 分鐘；和 Outlet 二選一，13:15 前離開" },
-        { time: "12:30", name: "或改去 Ashibinaa Outlet 快速採買（選配）", place: "ashibinaa", type: "shop", note: "和首里城公園二選一；離機場近，13:30 前離開" },
+        { time: "11:00", name: "首里城公園散步", place: "shuri", type: "spot", note: "和 Outlet 二選一，13:15 前離開" },
+        { time: "11:00", name: "或改去 Ashibinaa Outlet 快速採買（選配）", place: "ashibinaa", type: "shop", note: "和首里城公園二選一；離機場近，13:30 前離開" },
+        { time: "12:30", name: "午餐（待定）", type: "food", note: "可在 Outlet 吃，或還車後在機場吃" },
         { time: "13:45", name: "加油、還車、搭接駁車", place: "oka", type: "move", note: "還車後搭接駁車到機場，多留一點時間" },
         { time: "14:45", name: "抵達機場報到", place: "oka", type: "move", note: "國際線起飛前 2 小時報到；機場連結航廈也有塩屋" }
       ]
@@ -200,7 +203,7 @@ window.TRIP = {
   // ---------- 行前清單（勾選狀態存在瀏覽器中） ----------
   checklist: [
     { group: "盡早預訂", items: ["租車", "住宿：那霸・北谷・本部（Costa Bella 開放 4 月預約後比價）", "美麗海水族館門票", "OLU Grill 晚餐（選配）", "青之洞窟浮潛（選配）", "Petaluna 北谷調香體驗（確認需不需要預約）"] },
-    { group: "出發前確認", items: ["Fontana Gelato 山苦瓜口味是否供應", "mille mele 那霸機場店的位置和營業時間", "DEAR OKINAWA 4/8（四） 有沒有開（看 IG）", "花商、鹽屋、Petaluna 的營業時間", "Fluffy Coconut 地址、營業時間、會不會提早賣完", "WaGyu Café KAPUKA 4/9（五）晚餐訂位", "お食事処 文ちゃん 還有沒有營業（打電話確認）", "首里茶房 美里うどぅん 4/14（三）營業時間", "琉球村營業時間與門票"] },
+    { group: "出發前確認", items: ["Fontana Gelato 山苦瓜口味是否供應", "mille mele 那霸機場店的位置和營業時間", "DEAR OKINAWA 4/8（四） 有沒有開（看 IG）", "花商、鹽屋、Petaluna 的營業時間", "Fluffy Coconut 地址、營業時間、會不會提早賣完", "WaGyu Café KAPUKA 4/9（五）晚餐訂位", "お食事処 文ちゃん 還有沒有營業（打電話確認）", "首里茶房 美里うどぅん 4/9（五）營業時間", "識名園開放時間、門票、停車","琉球村營業時間與門票"] },
     { group: "證件", items: ["護照（效期 6 個月以上）", "台灣駕照＋日文譯本", "Visit Japan Web 登錄", "旅遊保險"] },
     { group: "隨身物品", items: ["日圓・信用卡", "網卡 / eSIM", "充電器・行動電源・車用充電線", "防曬乳・墨鏡・帽子", "泳衣・拖鞋・浮潛用具", "薄外套"] }
   ],
