@@ -9,10 +9,10 @@ window.TRIP = {
   title: "沖繩 7 天自駕慢旅",
   subtitle: "看海・放鬆・美食・購物・自然",
   // 有內容時會在首頁顯示提醒橫幅；不需要時改成 "" 即可
-  notice: "日期 4/17–4/23，避開日本黃金週（4/29 起）。5 人、台中出發，優先選星宇（尚未訂票）。住宿候選原本以 2 人查價，要用 5 人重查。",
-  start: "2027-04-17", // YYYY-MM-DD
-  end: "2027-04-23",
-  people: 5,
+  notice: "機票已訂：2 人，台中來回，4/8（四）–4/14（三）。住宿候選價格是按舊日期 4/21–4/23 查的，要用新日期重查。",
+  start: "2027-04-08", // YYYY-MM-DD
+  end: "2027-04-14",
+  people: 2,
   currency: "TWD",
 
   // ---------- 地點（行程與地圖共用） ----------
@@ -65,7 +65,7 @@ window.TRIP = {
       area: "那霸",
       stay: "那霸市區（1 晚）",
       items: [
-        { time: "15:45", name: "抵達那霸機場", place: "oka", type: "move", note: "星宇 JX302（台中 13:10 出發，尚未訂票）；入境、領行李約抓 45 分鐘" },
+        { time: "15:45", name: "抵達那霸機場", place: "oka", type: "move", note: "入境、領行李約抓 45 分鐘" },
         { time: "16:30", name: "DEAR OKINAWA 逛陶器", place: "dearokinawa", type: "shop", note: "連結航廈 2 樓 YUINICHI St.，在 Cocokara Fine 和黑船之間；7:00–20:30，不定休；可刷卡、PayPay" },
         { time: "16:50", name: "mille mele 那霸機場店 買蘋果派", place: "oka", type: "food", note: "主打「世界第一蘋果派」；網路上查不到這間店在機場哪一區，到現場再看樓層介紹" },
         { time: "17:10", name: "取車", place: "oka", type: "move", note: "租車公司接駁車在機場外；要先確認取車櫃台幾點關" },
@@ -114,7 +114,7 @@ window.TRIP = {
         { time: "09:00", name: "真榮田岬・青之洞窟浮潛（選配）", place: "bluecave", type: "spot", note: "需預約，視海況；不浮潛可看海" },
         { time: "11:00", name: "琉球村：古民家、太鼓舞表演、午餐", place: "ryukyumura", type: "spot", note: "9:30–17:00（16:00 前要入園），離青之洞窟大約 5 分鐘" },
         { time: "15:00", name: "殘波岬 燈塔與斷崖", place: "zanpa", type: "spot", note: "開車到 BANTA 大約 10 分鐘" },
-        { time: "17:30", name: "⭐ BANTA CAFE 看夕陽", place: "banta", type: "food", note: "日落約 19:05（待確認）；最後點餐為日落時間" },
+        { time: "17:30", name: "⭐ BANTA CAFE 看夕陽", place: "banta", type: "food", note: "4/11 是週日，人多、週末 8:00 開門；日落約 18:50；最後點餐為日落時間" },
         { time: "19:30", name: "OLU Grill 鐵板燒晚餐（選配）", place: "banta", type: "food", note: "在 BANTA CAFE 旁，可網路預約" }
       ]
     },
@@ -127,7 +127,7 @@ window.TRIP = {
         { time: "10:00", name: "沖繩美麗海水族館", place: "churaumi", type: "spot", note: "先買好票，早點到人比較少" },
         { time: "13:00", name: "備瀨福木林道 散步・午餐", place: "bise", type: "spot", note: "可租腳踏車" },
         { time: "15:30", name: "瀨底大橋・Anchi 海灘拍照", place: "sesokobr", type: "spot", note: "車停橋頭停車場；海流快，不游泳" },
-        { time: "17:00", name: "入住，瀨底海灘看夕陽", place: "sesoko", type: "spot", note: "有防水母網；4/21 是否已開放游泳要確認" }
+        { time: "17:00", name: "入住，瀨底海灘看夕陽", place: "sesoko", type: "spot", note: "有防水母網；4/12 是否已開放游泳要確認" }
       ]
     },
     {
@@ -136,7 +136,7 @@ window.TRIP = {
       stay: "本部",
       items: [
         { time: "10:00", name: "開車過古宇利大橋", place: "kouri", type: "spot", note: "細節待排（見 spots/north.md）" },
-        { time: "11:00", name: "Tinu 海灘・心形岩", place: "tinu", type: "spot", note: "4/22 大潮，乾潮 13:42，中午前後岩場露出很多，可以走下去；穿防滑鞋" },
+        { time: "11:00", name: "Tinu 海灘・心形岩", place: "tinu", type: "spot", note: "4/13 是小潮：滿潮 10:23、乾潮 17:56（50cm，退得不多），中午岩場不太會露出；這時段反而適合拍「心形岩浮在海上」；穿防滑鞋" },
         { time: "12:30", name: "⭐ お食事処 文ちゃん 午餐", place: "fumichan", type: "food", note: "在高處，看得到大橋；11:00–18:00，週三公休；上菜慢，要留 75 分鐘；有網站標示已關店，出發前一定要打電話確認；4 月吃不到在地海膽，不建議點海膽丼；備案是しらさ食堂或 KOURI SHRIMP（見 spots/north.md）" },
         { time: "14:00", name: "海灘放空、島上咖啡廳", type: "spot" },
         { time: "17:30", name: "回住宿，晚餐", type: "stay" }
@@ -151,25 +151,25 @@ window.TRIP = {
         { time: "11:00", name: "⭐ 首里茶房 美里うどぅん 午餐", place: "misato", type: "food", note: "11:00 開門，建議一開門就到；人氣第一是美里御殿沖繩麵，也有海葡萄丼；午餐大約 ¥1,000；營業到 16:00 或 18:00（資料不一致，要確認）" },
         { time: "12:15", name: "首里城公園散步", place: "shuri", type: "spot", note: "開車大約 5 分鐘；和 Outlet 二選一，13:15 前離開" },
         { time: "12:30", name: "或改去 Ashibinaa Outlet 快速採買（選配）", place: "ashibinaa", type: "shop", note: "和首里城公園二選一；離機場近，13:30 前離開" },
-        { time: "13:45", name: "加油、還車、搭接駁車", place: "oka", type: "move", note: "5 人還車和搬行李要多留時間" },
-        { time: "14:45", name: "抵達機場報到", place: "oka", type: "move", note: "星宇 16:45 起飛，17:25 到台中（尚未訂票）；機場連結航廈也有塩屋" }
+        { time: "13:45", name: "加油、還車、搭接駁車", place: "oka", type: "move", note: "還車後搭接駁車到機場，多留一點時間" },
+        { time: "14:45", name: "抵達機場報到", place: "oka", type: "move", note: "國際線起飛前 2 小時報到；機場連結航廈也有塩屋" }
       ]
     }
   ],
 
   // ---------- 交通 ----------
   flights: [
-    { leg: "去程 4/17", airline: "星宇（優先，未訂）", flight: "JX302", from: "RMQ", to: "OKA", depart: "13:10", arrive: "15:45", price: null },
-    { leg: "回程 4/23", airline: "星宇（優先，未訂）", flight: "航班待確認", from: "OKA", to: "RMQ", depart: "16:45", arrive: "17:25", price: null }
+    { leg: "去程 4/8（四）", airline: "已訂", flight: "", from: "RMQ", to: "OKA", depart: "", arrive: "", price: null },
+    { leg: "回程 4/14（三）", airline: "已訂", flight: "", from: "OKA", to: "RMQ", depart: "", arrive: "", price: null }
   ],
   car: {
     company: "待定",
-    pickup: "那霸機場 4/17",
-    dropoff: "那霸機場 4/23",
-    model: "7–8 人座廂型車（5 人＋行李）",
+    pickup: "那霸機場 4/8",
+    dropoff: "那霸機場 4/14",
+    model: "小型車即可（2 人＋行李）",
     price: null,
     notes: [
-      "4 月中旬不是日本連假，但熱門車型還是建議早訂",
+      "4 月上旬不是日本連假，但還是建議早訂",
       "需要台灣駕照＋日文譯本（監理站申請）",
       "建議加保免責補償（NOC），並加租 ETC 卡"
     ]
@@ -182,32 +182,32 @@ window.TRIP = {
 
   // ---------- 住宿 ----------
   stays: [
-    { nights: "4/17（1 晚）", name: "待定", area: "那霸市區", price: null, checkin: "", checkout: "", place: null },
-    { nights: "4/18–4/20（3 晚）", name: "待定", area: "北谷（美國村附近）", price: null, checkin: "", checkout: "", place: null },
-    { nights: "4/21–4/22（2 晚）", name: "候選（2 人 1 間房的每晚約價，5 人要重查，見 spots/stays-motobu.md）：ADAN RESORT 風 Fu NT$4,430／Lalamare 古宇利 NT$3,970／Mr.KINJO 本部 NT$3,000／Costa Bella（4 月尚未開放預約）", area: "本部半島", price: null, checkin: "", checkout: "", place: null }
+    { nights: "4/8（1 晚）", name: "待定", area: "那霸市區", price: null, checkin: "", checkout: "", place: null },
+    { nights: "4/9–4/11（3 晚）", name: "待定", area: "北谷（美國村附近）", price: null, checkin: "", checkout: "", place: null },
+    { nights: "4/12–4/13（2 晚）", name: "候選（2 人 1 間房、按舊日期 4/21–4/23 查的每晚約價，新日期要重查，見 spots/stays-motobu.md）：ADAN RESORT 風 Fu NT$4,430／Lalamare 古宇利 NT$3,970／Mr.KINJO 本部 NT$3,000／Costa Bella（4 月尚未開放預約）", area: "本部半島", price: null, checkin: "", checkout: "", place: null }
   ],
 
-  // ---------- 預算（5 人粗估：機票約每人 11,400；租車改大車為估計；其他由 2 人版按人數放大，單位為 currency；確定後改成實際數字） ----------
+  // ---------- 預算（2 人粗估，單位為 currency；確定後改成實際數字） ----------
   budget: [
-    { item: "機票", planned: 57000, actual: null },
-    { item: "住宿", planned: 100000, actual: null },
-    { item: "租車・油・ETC", planned: 20000, actual: null },
-    { item: "餐飲", planned: 45000, actual: null },
-    { item: "門票・活動", planned: 15000, actual: null },
-    { item: "購物", planned: 37500, actual: null }
+    { item: "機票", planned: 24000, actual: 23064 },
+    { item: "住宿", planned: 40000, actual: null },
+    { item: "租車・油・ETC", planned: 13000, actual: null },
+    { item: "餐飲", planned: 18000, actual: null },
+    { item: "門票・活動", planned: 6000, actual: null },
+    { item: "購物", planned: 15000, actual: null }
   ],
 
   // ---------- 行前清單（勾選狀態存在瀏覽器中） ----------
   checklist: [
-    { group: "盡早預訂", items: ["租車", "住宿：那霸・北谷・本部（Costa Bella 開放 4 月預約後比價）", "機票", "美麗海水族館門票", "OLU Grill 晚餐（選配）", "青之洞窟浮潛（選配）", "Petaluna 北谷調香體驗（確認需不需要預約）"] },
-    { group: "出發前確認", items: ["Fontana Gelato 山苦瓜口味是否供應", "mille mele 那霸機場店的位置和營業時間", "DEAR OKINAWA 4/17（六） 有沒有開（看 IG）", "花商、鹽屋、Petaluna 的營業時間", "Fluffy Coconut 地址、營業時間、會不會提早賣完", "WaGyu Café KAPUKA 4/18（日）晚餐訂位", "お食事処 文ちゃん 還有沒有營業（打電話確認）", "首里茶房 美里うどぅん 4/23（五）營業時間", "琉球村營業時間與門票"] },
+    { group: "盡早預訂", items: ["租車", "住宿：那霸・北谷・本部（Costa Bella 開放 4 月預約後比價）", "美麗海水族館門票", "OLU Grill 晚餐（選配）", "青之洞窟浮潛（選配）", "Petaluna 北谷調香體驗（確認需不需要預約）"] },
+    { group: "出發前確認", items: ["Fontana Gelato 山苦瓜口味是否供應", "mille mele 那霸機場店的位置和營業時間", "DEAR OKINAWA 4/8（四） 有沒有開（看 IG）", "花商、鹽屋、Petaluna 的營業時間", "Fluffy Coconut 地址、營業時間、會不會提早賣完", "WaGyu Café KAPUKA 4/9（五）晚餐訂位", "お食事処 文ちゃん 還有沒有營業（打電話確認）", "首里茶房 美里うどぅん 4/14（三）營業時間", "琉球村營業時間與門票"] },
     { group: "證件", items: ["護照（效期 6 個月以上）", "台灣駕照＋日文譯本", "Visit Japan Web 登錄", "旅遊保險"] },
     { group: "隨身物品", items: ["日圓・信用卡", "網卡 / eSIM", "充電器・行動電源・車用充電線", "防曬乳・墨鏡・帽子", "泳衣・拖鞋・浮潛用具", "薄外套"] }
   ],
 
   tips: [
-    "4 月中旬沖繩白天約 22–25°C，可以下水但偏涼，紫外線很強",
-    "4/17–4/23 不是日本連假（黃金週 4/29 才開始），人潮比較少，熱門景點還是早點到",
+    "4 月上旬沖繩白天約 21–24°C，可以下水但偏涼，紫外線很強",
+    "4/8–4/14 不是日本連假（黃金週 4/29 才開始），人潮比較少；4/10–4/11 是週末，熱門景點早點到",
     "沖繩梅雨季大約 5 月上中旬開始，這趟在梅雨前",
     "日本靠左行駛，市區速限多為 40–50 km/h",
     "小店、市場很多只收現金"
