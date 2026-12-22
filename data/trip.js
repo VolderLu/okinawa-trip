@@ -106,7 +106,7 @@ window.TRIP = {
         { time: "11:30", name: "伊計海灘 玩水、放鬆", place: "ikei", type: "spot", note: "珊瑚礁海灣，需入場費" },
         { time: "15:00", name: "濱比嘉島 シルミチュー、漁村散步", place: "hamahiga", type: "spot", note: "可去おしゃべりおばあカフェ喝杯飲料" },
         { time: "16:45", name: "Fluffy Coconut 馬拉薩達", place: "fluffy", type: "food", note: "在胡屋（沖繩市），從濱比嘉島回程順路，到 AEON 大約 10 分鐘；有砂糖、香草鮮奶油、起司奶油口味；可用 PayPay；開門時常排隊，下午可能賣完，營業時間和地址要先確認" },
-        { time: "18:00", name: "AEON MALL Rycom 逛街、晚餐", place: "aeon", type: "shop" }
+        { time: "18:00", name: "AEON MALL Rycom 逛街、UNIQLO、晚餐", place: "aeon", type: "shop", note: "商場內有 UNIQLO（ユニクロ），樓層和營業時間出發前確認；先逛 UNIQLO 再吃晚餐" }
       ]
     },
     {
