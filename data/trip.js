@@ -66,16 +66,16 @@ window.TRIP = {
       area: "那霸",
       stay: "那霸市區（1 晚）",
       items: [
-        { time: "15:45", name: "抵達那霸機場", place: "oka", type: "move", note: "入境、領行李約抓 45 分鐘" },
+        { time: "下午", name: "抵達那霸機場", place: "oka", type: "move", note: "入境、領行李" },
         { time: "16:30", name: "DEAR OKINAWA 逛陶器", place: "dearokinawa", type: "shop", note: "連結航廈 2 樓 YUINICHI St.，在 Cocokara Fine 和黑船之間；7:00–20:30，不定休；可刷卡、PayPay" },
         { time: "16:50", name: "mille mele 那霸機場店 買蘋果派", place: "oka", type: "food", note: "主打「世界第一蘋果派」；網路上查不到這間店在機場哪一區，到現場再看樓層介紹" },
-        { time: "17:10", name: "取車", place: "oka", type: "move", note: "租車公司接駁車在機場外；要先確認取車櫃台幾點關" },
-        { time: "18:00", name: "飯店 check-in、停好車，接下來都用走的", type: "stay", note: "選有停車場的飯店" },
-        { time: "18:30", name: "牧志公設市場 海鮮晚餐", place: "makishi", type: "food", note: "1 樓買海鮮，2 樓代客料理；店家打烊時間要確認" },
-        { time: "19:45", name: "Fontana Gelato 山苦瓜冰淇淋", place: "fontana", type: "food", note: "10:30–21:30；山苦瓜口味可能是季節限定，要先確認" },
-        { time: "20:00", name: "花商 花生豆腐（選配）", place: "hanasho", type: "food", note: "新天地市場通；營業時間要確認，這時可能已經打烊" },
-        { time: "20:10", name: "鹽屋 雪鹽冰淇淋", place: "shioya", type: "food", note: "櫃台有各種鹽可以自己加；國際通入口的雪塩さんど也有賣" },
-        { time: "20:30", name: "國際通 散步逛街", place: "kokusai", type: "shop" }
+        { time: "17:20", name: "搭接駁車去取車", place: "oka", type: "move", note: "ORIX 那霸機場店，預約 18:00。超過預約時間 1 小時沒聯絡會被取消，會晚到要先聯絡店家" },
+        { time: "18:50", name: "飯店 check-in、停好車，接下來都用走的", type: "stay", note: "選有停車場的飯店" },
+        { time: "19:20", name: "牧志公設市場 海鮮晚餐", place: "makishi", type: "food", note: "1 樓買海鮮，2 樓代客料理；店家打烊時間要確認" },
+        { time: "20:30", name: "Fontana Gelato 山苦瓜冰淇淋", place: "fontana", type: "food", note: "10:30–21:30；山苦瓜口味可能是季節限定，要先確認" },
+        { time: "20:45", name: "花商 花生豆腐（選配）", place: "hanasho", type: "food", note: "新天地市場通；營業時間要確認，這時可能已經打烊" },
+        { time: "20:55", name: "鹽屋 雪鹽冰淇淋", place: "shioya", type: "food", note: "櫃台有各種鹽可以自己加；國際通入口的雪塩さんど也有賣" },
+        { time: "21:10", name: "國際通 散步逛街", place: "kokusai", type: "shop" }
       ]
     },
     {
@@ -151,11 +151,11 @@ window.TRIP = {
       stay: "",
       items: [
         { time: "09:00", name: "本部退房，走高速道路南下", type: "move", note: "約 1 小時 30 分，在那霸 IC 下高速公路" },
-        { time: "11:00", name: "首里城公園散步", place: "shuri", type: "spot", note: "和 Outlet 二選一，13:15 前離開" },
-        { time: "11:00", name: "或改去 Ashibinaa Outlet 快速採買（選配）", place: "ashibinaa", type: "shop", note: "和首里城公園二選一；離機場近，13:30 前離開" },
-        { time: "12:30", name: "午餐（待定）", type: "food", note: "可在 Outlet 吃，或還車後在機場吃" },
-        { time: "13:45", name: "加油、還車、搭接駁車", place: "oka", type: "move", note: "還車後搭接駁車到機場，多留一點時間" },
-        { time: "14:45", name: "抵達機場報到", place: "oka", type: "move", note: "國際線起飛前 2 小時報到；機場連結航廈也有塩屋" }
+        { time: "11:00", name: "首里城公園散步", place: "shuri", type: "spot", note: "和 Outlet 二選一，12:30 前離開" },
+        { time: "11:00", name: "或改去 Ashibinaa Outlet 快速採買（選配）", place: "ashibinaa", type: "shop", note: "和首里城公園二選一；離機場近，12:50 前離開" },
+        { time: "12:30", name: "午餐（待定）", type: "food", note: "可在 Outlet 提早吃，或還車後在機場吃" },
+        { time: "13:10", name: "加油、還車、搭接駁車", place: "oka", type: "move", note: "13:30 前要還到 ORIX 那霸機場店；還車後搭接駁車到機場" },
+        { time: "14:45", name: "抵達機場報到", place: "oka", type: "move", note: "機場連結航廈也有塩屋" }
       ]
     }
   ],
@@ -166,15 +166,16 @@ window.TRIP = {
     { leg: "回程 4/14（三）", airline: "已訂", flight: "", from: "OKA", to: "RMQ", depart: "", arrive: "", price: null }
   ],
   car: {
-    company: "待定",
-    pickup: "那霸機場 4/8",
-    dropoff: "那霸機場 4/14",
-    model: "小型車即可（2 人＋行李）",
-    price: null,
+    company: "ORIX 租車（已預約，到店付款）",
+    pickup: "那霸機場店 4/8 18:00",
+    dropoff: "那霸機場店 4/14 13:30",
+    model: "SA CLASS 小型車，禁菸",
+    price: 12312,
     notes: [
-      "4 月上旬不是日本連假，但還是建議早訂",
-      "需要台灣駕照＋日文譯本（監理站申請）",
-      "建議加保免責補償（NOC），並加租 ETC 卡"
+      "總價 ¥60,060（含稅），台幣以 1 JPY = 0.205 TWD 估算；含免責險、租車安心優惠制度、機場接送",
+      "取車要帶：台灣駕照＋日文譯本（監理站申請）、護照",
+      "取車日前 7 日以前取消免費，之後收取消費",
+      "預約內容沒有 ETC 卡，要另外向店家確認能不能加租"
     ]
   },
   transportNotes: [
@@ -194,7 +195,7 @@ window.TRIP = {
   budget: [
     { item: "機票", planned: 24000, actual: 23064 },
     { item: "住宿", planned: 40000, actual: null },
-    { item: "租車・油・ETC", planned: 13000, actual: null },
+    { item: "租車・油・ETC", planned: 15000, actual: null },
     { item: "餐飲", planned: 18000, actual: null },
     { item: "門票・活動", planned: 6000, actual: null },
     { item: "購物", planned: 15000, actual: null }
@@ -202,8 +203,8 @@ window.TRIP = {
 
   // ---------- 行前清單（勾選狀態存在瀏覽器中） ----------
   checklist: [
-    { group: "盡早預訂", items: ["租車", "住宿：那霸・北谷・本部（Costa Bella 開放 4 月預約後比價）", "美麗海水族館門票", "OLU Grill 晚餐（選配）", "青之洞窟浮潛（選配）", "Petaluna 北谷調香體驗（確認需不需要預約）"] },
-    { group: "出發前確認", items: ["Fontana Gelato 山苦瓜口味是否供應", "mille mele 那霸機場店的位置和營業時間", "DEAR OKINAWA 4/8（四） 有沒有開（看 IG）", "花商、鹽屋、Petaluna 的營業時間", "Fluffy Coconut 地址、營業時間、會不會提早賣完", "WaGyu Café KAPUKA 4/9（五）晚餐訂位", "お食事処 文ちゃん 還有沒有營業（打電話確認）", "首里茶房 美里うどぅん 4/9（五）營業時間", "識名園開放時間、門票、停車","琉球村營業時間與門票", "塔可飯（タコライス）：店家待找，找到後再決定排哪一天"] },
+    { group: "盡早預訂", items: ["住宿：那霸・北谷・本部（Costa Bella 開放 4 月預約後比價）", "美麗海水族館門票", "OLU Grill 晚餐（選配）", "青之洞窟浮潛（選配）", "Petaluna 北谷調香體驗（確認需不需要預約）"] },
+    { group: "出發前確認", items: ["Fontana Gelato 山苦瓜口味是否供應", "mille mele 那霸機場店的位置和營業時間", "DEAR OKINAWA 4/8（四） 有沒有開（看 IG）", "花商、鹽屋、Petaluna 的營業時間", "Fluffy Coconut 地址、營業時間、會不會提早賣完", "WaGyu Café KAPUKA 4/9（五）晚餐訂位", "お食事処 文ちゃん 還有沒有營業（打電話確認）", "首里茶房 美里うどぅん 4/9（五）營業時間", "識名園開放時間、門票、停車","琉球村營業時間與門票", "塔可飯（タコライス）：店家待找，找到後再決定排哪一天", "ORIX 能不能加租 ETC 卡"] },
     { group: "證件", items: ["護照（效期 6 個月以上）", "台灣駕照＋日文譯本", "Visit Japan Web 登錄", "旅遊保險"] },
     { group: "隨身物品", items: ["日圓・信用卡", "網卡 / eSIM", "充電器・行動電源・車用充電線", "防曬乳・墨鏡・帽子", "泳衣・拖鞋・浮潛用具", "薄外套"] }
   ],
